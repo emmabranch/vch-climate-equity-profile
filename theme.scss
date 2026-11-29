@@ -5,27 +5,34 @@
 
 /*-- scss:rules --*/
 
-/* ---------- Project colours: Leaf green ---------- */
+/* ---------- Project colours: Harbour teal, Colour block style ---------- */
 :root {
-  --eb-accent: #3f7d2c;
-  --eb-accent-2: #8cc152;
-  --eb-accent-light: #b5e08a;
-  --eb-hero-glow: rgba(140, 193, 82, 0.30);
-  --eb-hero-shade: 9, 28, 30;
+  --eb-accent: #006789;
+  --eb-accent-2: #AEB7FD;
+  --eb-accent-light: #00BAF8;
+  --eb-pop: #AEB7FD;
+  --eb-hero-glow: rgba(0, 0, 0, 0);
+  /* Colour block style: hero in a deeper teal (#004A63), paper text, lavender accent words and button */
+  --eb-hero-shade: 0, 74, 99;
+  --eb-hero-ink: #F3EEE3;
+  --eb-hero-accent: var(--eb-pop);
+  --eb-hero-btn: var(--eb-pop);
+  --eb-hero-btn-ink: #111111;
+  --eb-stripe: #111111;
 }
 
 /* ---------- Hero: let the vegetation stripes show ----------
-   The stripes change colour gradually, so thin dark gaps make them read as
-   stripes, and the overlay is lighter on the right where there is no text. */
+   Solid deep teal behind the text, then a short fade so the stripes on the
+   right show in their true tan and green (a see-through teal turns them grey). */
 .hero-full .hero-bg rect {
-  stroke: rgba(9, 28, 30, 0.9);
+  stroke: #111111;
   stroke-width: 3px;
   vector-effect: non-scaling-stroke;
 }
 .hero-full::before {
   background:
     radial-gradient(circle at 82% 20%, var(--eb-hero-glow) 0%, rgba(0, 0, 0, 0) 42%),
-    linear-gradient(100deg, rgba(9, 28, 30, 0.96) 0%, rgba(9, 28, 30, 0.82) 42%, rgba(9, 28, 30, 0.15) 100%);
+    linear-gradient(100deg, rgba(0, 74, 99, 1) 0%, rgba(0, 74, 99, 1) 60%, rgba(0, 74, 99, 0.6) 72%, rgba(0, 74, 99, 0) 84%);
 }
 
 /* A long headline, so slightly smaller type and less space under the notes,
@@ -37,16 +44,16 @@
 /* On phones the text runs the full width, so keep the overlay darker throughout */
 @media (max-width: 700px) {
   .hero-full::before {
-    background: linear-gradient(100deg, rgba(9, 28, 30, 0.94) 0%, rgba(9, 28, 30, 0.86) 60%, rgba(9, 28, 30, 0.7) 100%);
+    background: linear-gradient(100deg, rgba(0, 74, 99, 0.97) 0%, rgba(0, 74, 99, 0.94) 60%, rgba(0, 74, 99, 0.88) 100%);
   }
 }
 
-/* ---------- Stat boxes: leaf greens, tomato for the priority areas ---------- */
+/* ---------- Stat boxes: teal, sky, lavender; tomato for the priority areas ---------- */
 .stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.stat-box:nth-child(1) { border-top-color: #3f7d2c; }
+.stat-box:nth-child(1) { border-top-color: #006789; }
 .stat-box:nth-child(2) { border-top-color: #FF5A36; }
-.stat-box:nth-child(3) { border-top-color: #8cc152; }
-.stat-box:nth-child(4) { border-top-color: #2a5a1d; }
+.stat-box:nth-child(3) { border-top-color: #00BAF8; }
+.stat-box:nth-child(4) { border-top-color: #AEB7FD; }
 .stat-box .num { white-space: nowrap; }
 .stat-box .num:has(.vs) { font-size: 1.5rem; }
 .stat-box .num .vs {
@@ -70,7 +77,7 @@ main .leaflet-container { box-shadow: 6px 6px 0 #111111; }
   color: #111111;
   background: #ffffff;
   border: 2px solid #111111;
-  border-left: 8px solid #FFD23F;
+  border-left: 8px solid #AEB7FD;
   padding: 0.7rem 1rem;
   margin: 1rem 0 1.5rem;
 }
