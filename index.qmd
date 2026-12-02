@@ -65,8 +65,8 @@ div(class = "hero-full",
   div(class = "hero-inner",
     div(class = "eyebrow", "Independent portfolio project · open data"),
     h1(class = "hero-title",
-       "Who is most vulnerable to heat and smoke?", " ",
-       span(class = "accent", "And where is green cover lowest?")),
+       "VCH climate equity profile.", " ",
+       span(class = "accent", "Social vulnerability and green cover, by neighbourhood.")),
     p(class = "hero-lede", sprintf(
       "A transparent social vulnerability index for %s neighbourhoods in the Vancouver Coastal Health region, mapped alongside vegetation cover. In the large urban area, vegetation covers %.0f%% of land in the most vulnerable fifth of neighbourhoods, compared with %.0f%% in the least vulnerable fifth.",
       f0(n_da), veg_q5, veg_q1)),
@@ -80,6 +80,7 @@ div(class = "hero-full",
 
 ```{r}
 #| label: stats
+#| column: page
 stat <- function(num, lab) div(class = "stat-box", div(class = "num", num), div(class = "lab", lab))
 
 div(class = "stat-row lift",
