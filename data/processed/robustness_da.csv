@@ -1,0 +1,1774 @@
+DAUID,share_priority,tier,lisa_cluster,lisa_p
+59150004,0,NA,Not significant,0.097
+59150005,0,NA,Not significant,0.304
+59150006,0,NA,Not significant,0.273
+59150007,0,NA,Not significant,0.491
+59150008,0,NA,Not significant,0.341
+59150009,0,NA,Not significant,0.258
+59150010,0,NA,Not significant,0.638
+59150012,0,NA,Not significant,0.155
+59150013,0,NA,Not significant,NA
+59150014,0,NA,Not significant,0.751
+59150015,0,NA,Not significant,NA
+59150016,0,NA,Not significant,0.597
+59150017,0,NA,Not significant,NA
+59150018,0,NA,Not significant,0.884
+59150019,0,NA,Not significant,0.223
+59150020,0,NA,Not significant,0.608
+59150021,0,NA,Not significant,0.159
+59150022,0,NA,Not significant,0.203
+59150023,0,NA,Not significant,0.49
+59150024,0,NA,Not significant,NA
+59150025,0,NA,Not significant,0.231
+59150027,0,NA,Not significant,0.616
+59150028,0,NA,Not significant,0.489
+59150029,0,NA,Not significant,0.383
+59150030,0,NA,Not significant,0.2
+59150031,0,NA,Not significant,0.655
+59150032,0,NA,Not significant,0.728
+59150033,0,NA,Not significant,0.283
+59150034,0,NA,Not significant,0.111
+59150035,0,NA,Not significant,0.786
+59150036,0,NA,Not significant,0.802
+59150037,0,NA,Not significant,0.973
+59150038,0,NA,Not significant,0.428
+59150039,0,NA,Not significant,0.51
+59150040,0,NA,Not significant,0.533
+59150041,0,NA,Not significant,0.417
+59150042,0,NA,Not significant,0.194
+59150043,0,NA,Not significant,0.167
+59150044,0,NA,Not significant,NA
+59150045,0.849,Robust priority,Not significant,0.237
+59150046,0,NA,Not significant,0.096
+59150047,0,NA,Not significant,0.378
+59150048,0,NA,Not significant,0.189
+59150049,0,NA,Not significant,0.362
+59150050,0,NA,Not significant,0.595
+59150051,0,NA,Not significant,0.867
+59150052,0,NA,Not significant,0.556
+59150053,0,NA,Not significant,0.506
+59150054,0,NA,Not significant,0.073
+59150055,0,NA,Not significant,0.215
+59150056,0,NA,Not significant,0.236
+59150059,0,NA,Not significant,0.112
+59150062,0,NA,Not significant,0.106
+59150064,0.385,"Priority, sensitive to weights",Not significant,0.546
+59150067,0,NA,Not significant,0.963
+59150068,0,NA,Not significant,0.052
+59150069,0,NA,Outlier,0.027
+59150070,0,NA,Not significant,NA
+59150071,0.022,NA,Not significant,0.356
+59150072,0,NA,Not significant,0.326
+59150073,0,NA,Not significant,0.097
+59150074,0,NA,Not significant,0.288
+59150075,0,NA,Not significant,0.293
+59150076,0,NA,Not significant,0.06
+59150077,0,NA,Not significant,0.067
+59150078,0,NA,Low-low,0.006
+59150079,0,NA,Not significant,0.054
+59150080,0,NA,Low-low,0.016
+59150081,0,NA,Not significant,0.513
+59150082,0,NA,Not significant,0.397
+59150083,0,NA,Not significant,0.61
+59150084,0.97,Robust priority,Not significant,0.06
+59150085,0.872,Robust priority,High-high (hotspot),0.015
+59150086,0.942,Robust priority,Not significant,0.188
+59150087,0.368,NA,High-high (hotspot),0.03
+59150088,0.133,NA,Not significant,0.342
+59150089,0,NA,Not significant,0.978
+59150090,0,NA,Not significant,0.493
+59150091,0.557,"Priority, sensitive to weights",Not significant,0.818
+59150092,0.822,Robust priority,Not significant,0.536
+59150093,0,NA,Not significant,0.489
+59150094,0,NA,Not significant,0.158
+59150095,0,NA,Not significant,0.69
+59150096,0,NA,Low-low,0.006
+59150097,0,NA,Not significant,0.146
+59150098,0,NA,Not significant,0.737
+59150099,0,NA,Not significant,0.09
+59150100,0,NA,Not significant,0.479
+59150101,0,NA,Not significant,NA
+59150102,0,NA,Not significant,0.212
+59150103,0,NA,Not significant,0.195
+59150104,0,NA,Not significant,0.171
+59150105,0,NA,Not significant,NA
+59150106,0,NA,Low-low,0.01
+59150107,0,NA,Low-low,0.003
+59150108,0,NA,Low-low,0.003
+59150109,0,NA,Low-low,0.004
+59150110,0,NA,Not significant,0.252
+59150111,0,NA,Not significant,0.607
+59150112,0,NA,Not significant,0.512
+59150113,0,NA,Not significant,0.104
+59150114,0,NA,Low-low,0.024
+59150115,0,NA,Not significant,0.064
+59150116,0,NA,Not significant,0.452
+59150117,0,NA,Outlier,0.002
+59150118,0,NA,Not significant,0.256
+59150119,0,NA,Outlier,0.007
+59150120,0,NA,Low-low,0.035
+59150121,0,NA,Low-low,0.002
+59150122,0,NA,Not significant,0.125
+59150123,0,NA,Not significant,0.285
+59150124,0,NA,Low-low,0.003
+59150125,0,NA,Not significant,0.108
+59150126,0,NA,Low-low,0.02
+59150127,0,NA,Low-low,0.003
+59150129,0,NA,Low-low,0.003
+59150130,0,NA,Not significant,0.073
+59150131,0,NA,Not significant,0.092
+59150132,0,NA,Low-low,0.004
+59150133,0,NA,Not significant,0.205
+59150134,0,NA,Not significant,0.09
+59150135,0,NA,Not significant,0.085
+59150136,0,NA,Not significant,0.064
+59150137,0,NA,Outlier,0.016
+59150140,0,NA,Not significant,0.96
+59150141,0,NA,Not significant,0.362
+59150142,0,NA,Not significant,0.683
+59150143,0,NA,Not significant,0.248
+59150145,0,NA,Low-low,0.005
+59150146,0,NA,Not significant,0.089
+59150147,0,NA,Not significant,0.364
+59150148,0,NA,Outlier,0.019
+59150152,0,NA,Outlier,0.004
+59150153,0,NA,Not significant,0.186
+59150157,0,NA,Low-low,0.002
+59150158,0,NA,Low-low,0.033
+59150159,0,NA,Low-low,0.009
+59150160,0,NA,Low-low,0.001
+59150161,0,NA,Low-low,0.001
+59150162,0,NA,Not significant,0.082
+59150163,0,NA,Low-low,0.015
+59150164,0,NA,Low-low,0.041
+59150165,0,NA,Low-low,0.003
+59150166,0,NA,Low-low,0.001
+59150167,0,NA,Low-low,0.047
+59150174,0,NA,Not significant,0.117
+59150175,0,NA,Low-low,0.039
+59150176,0,NA,Not significant,NA
+59150177,0,NA,Not significant,0.102
+59150178,0,NA,Low-low,0.002
+59150179,0,NA,Low-low,0.01
+59150180,0,NA,Not significant,0.057
+59150181,0,NA,Not significant,0.206
+59150182,0,NA,Not significant,0.59
+59150183,0,NA,Not significant,0.669
+59150184,0.851,Robust priority,Not significant,0.543
+59150185,0,NA,Not significant,0.74
+59150186,0.898,Robust priority,High-high (hotspot),0.025
+59150187,0,NA,Not significant,0.056
+59150188,0,NA,High-high (hotspot),0.034
+59150189,0,NA,Not significant,0.079
+59150190,0.281,NA,High-high (hotspot),0.016
+59150191,0.289,NA,Not significant,0.288
+59150192,0,NA,Not significant,0.079
+59150193,0.212,NA,Not significant,0.518
+59150194,0.666,"Priority, sensitive to weights",Not significant,0.483
+59150195,0,NA,Not significant,0.192
+59150196,0,NA,Not significant,0.25
+59150197,0.836,Robust priority,Not significant,0.435
+59150198,0,NA,Not significant,0.1
+59150199,0,NA,Not significant,0.325
+59150200,0,NA,Not significant,0.501
+59150201,0,NA,Not significant,0.829
+59150202,0,NA,Low-low,0.018
+59150203,0,NA,Low-low,0.004
+59150204,0,NA,Not significant,0.426
+59150205,0,NA,Not significant,0.192
+59150206,0,NA,Not significant,0.124
+59150207,0,NA,Low-low,0.006
+59150208,0,NA,Low-low,0.024
+59150209,0,NA,Not significant,0.216
+59150210,0,NA,Low-low,0.004
+59150211,0,NA,Low-low,0.001
+59150212,0,NA,Low-low,0.009
+59150213,0,NA,Low-low,0.007
+59150214,0,NA,Outlier,0.001
+59150219,0,NA,Low-low,0.027
+59150220,0,NA,Low-low,0.038
+59150221,0,NA,Low-low,0.005
+59150222,0,NA,Outlier,0.001
+59150223,0,NA,Low-low,0.019
+59150224,0,NA,Low-low,0.001
+59150225,0,NA,Low-low,0.026
+59150226,0,NA,Low-low,0.005
+59150227,0,NA,Low-low,0.001
+59150228,0,NA,Not significant,0.051
+59150229,0,NA,Low-low,0.002
+59150230,0,NA,Low-low,0.001
+59150231,0,NA,Low-low,0.019
+59150232,0,NA,Not significant,0.217
+59150234,0,NA,Not significant,0.41
+59150235,0,NA,Low-low,0.037
+59150236,0,NA,Outlier,0.001
+59150237,0,NA,Not significant,0.167
+59150238,0,NA,Not significant,NA
+59150240,0,NA,Not significant,0.082
+59150241,0,NA,Low-low,0.031
+59150242,0,NA,Low-low,0.001
+59150243,0,NA,Low-low,0.039
+59150244,0,NA,Low-low,0.013
+59150245,0,NA,Not significant,0.195
+59150246,0,NA,Not significant,0.209
+59150249,0,NA,Low-low,0.006
+59150250,0,NA,Low-low,0.01
+59150251,0,NA,Not significant,0.143
+59150252,0,NA,Low-low,0.012
+59150307,0,NA,Not significant,0.647
+59150308,0,NA,Not significant,0.925
+59150309,0,NA,Not significant,0.817
+59150310,0.396,NA,Not significant,0.674
+59150311,0,NA,Not significant,0.771
+59150312,0,NA,Not significant,0.626
+59150313,0,NA,Not significant,0.406
+59150328,0,NA,Not significant,0.834
+59150329,0,NA,Not significant,NA
+59150330,0.004,NA,Not significant,0.406
+59150331,0.202,NA,Not significant,0.971
+59150332,0,NA,Not significant,0.937
+59150333,0.085,NA,Not significant,0.189
+59150334,0.609,"Priority, sensitive to weights",Not significant,0.87
+59150335,0,NA,Not significant,0.218
+59150336,0,NA,Not significant,0.609
+59150337,0,NA,Not significant,0.754
+59150338,0,NA,Not significant,0.675
+59150339,0,NA,Not significant,0.961
+59150340,0,NA,Not significant,0.969
+59150341,0,NA,Not significant,0.582
+59150342,0,NA,Not significant,0.382
+59150343,0,NA,Not significant,0.754
+59150344,0,NA,Not significant,0.682
+59150345,0,NA,Not significant,0.367
+59150346,0,NA,Not significant,0.646
+59150347,0.308,NA,Not significant,0.624
+59150348,0,NA,Not significant,0.709
+59150349,0,NA,Not significant,0.211
+59150350,0.68,"Priority, sensitive to weights",Not significant,0.349
+59150351,0,NA,Not significant,0.378
+59150352,0,NA,Not significant,0.201
+59150353,0,NA,Not significant,0.149
+59150354,0,NA,Not significant,0.13
+59150355,0,NA,Not significant,0.387
+59150356,0,NA,Not significant,0.739
+59150357,0,NA,Not significant,0.993
+59150358,0,NA,Not significant,0.515
+59150359,0.614,"Priority, sensitive to weights",Not significant,0.246
+59150360,0.421,NA,Not significant,0.646
+59150361,0,NA,Not significant,0.512
+59150362,0.003,NA,Not significant,0.751
+59150363,0,NA,Not significant,0.552
+59150364,0,NA,Not significant,0.709
+59150365,0,NA,Not significant,0.398
+59150366,0,NA,Not significant,0.54
+59150367,0,NA,Not significant,0.961
+59150368,0,NA,Not significant,0.333
+59150369,0.004,NA,Not significant,0.73
+59150371,0,NA,Not significant,0.748
+59150373,0,NA,Not significant,0.385
+59150375,0,NA,Not significant,0.34
+59150376,0,NA,Not significant,0.887
+59150377,0,NA,Not significant,0.323
+59150378,0,NA,Not significant,0.293
+59150379,0,NA,Not significant,0.056
+59150380,0,NA,Low-low,0.009
+59150381,0,NA,Not significant,0.871
+59150382,0,NA,Not significant,0.388
+59150383,0,NA,Not significant,0.403
+59150384,0,NA,Not significant,0.654
+59150385,0,NA,Not significant,0.661
+59150386,0,NA,Not significant,0.682
+59150387,0.001,NA,Not significant,0.879
+59150388,0,NA,Not significant,0.846
+59150389,0.187,NA,Not significant,0.821
+59150390,0.125,NA,Not significant,0.63
+59150391,0.592,"Priority, sensitive to weights",Not significant,0.792
+59150392,0.249,NA,Not significant,0.429
+59150393,0.019,NA,Not significant,0.169
+59150394,0.52,"Priority, sensitive to weights",High-high (hotspot),0.039
+59150395,0.331,NA,Not significant,0.262
+59150396,0,NA,Not significant,0.148
+59150397,0.341,NA,Not significant,0.192
+59150398,0.036,NA,Not significant,0.196
+59150399,0.326,"Priority, sensitive to weights",Not significant,0.79
+59150400,0.016,NA,Not significant,0.52
+59150401,0.148,NA,High-high (hotspot),0.033
+59150402,0,NA,Not significant,0.828
+59150403,0.282,NA,Not significant,0.209
+59150404,0.309,NA,Not significant,0.231
+59150405,0.575,"Priority, sensitive to weights",Not significant,0.11
+59150406,0,NA,Not significant,0.059
+59150407,0,NA,Not significant,NA
+59150408,0.538,"Priority, sensitive to weights",Not significant,0.745
+59150409,0,NA,Not significant,0.403
+59150410,0.054,NA,Not significant,0.746
+59150412,0,NA,Not significant,0.921
+59150414,0.232,NA,Not significant,0.663
+59150415,0,NA,Not significant,0.766
+59150416,0.089,NA,Not significant,0.503
+59150417,0,NA,Not significant,0.53
+59150419,0,NA,Not significant,0.428
+59150420,0.089,NA,Not significant,0.613
+59150421,0.246,NA,Not significant,0.296
+59150422,0,NA,Not significant,0.855
+59150423,0,NA,Not significant,0.158
+59150424,0,NA,Not significant,0.779
+59150425,0,NA,Not significant,0.681
+59150426,0,NA,Not significant,0.816
+59150427,0,NA,Not significant,0.397
+59150428,0,NA,Not significant,NA
+59150429,0.031,NA,Not significant,0.212
+59150430,0,NA,Not significant,0.309
+59150431,0.499,"Priority, sensitive to weights",Not significant,0.07
+59150432,0,NA,Not significant,0.432
+59150433,0,NA,Not significant,0.541
+59150434,0,NA,Not significant,0.975
+59150435,0.031,NA,Not significant,0.368
+59150436,0.093,NA,Not significant,0.835
+59150437,0.566,"Priority, sensitive to weights",Not significant,0.706
+59150438,0.161,NA,Not significant,0.289
+59150439,0,NA,Not significant,0.349
+59150440,0.096,NA,Not significant,0.1
+59150442,0,NA,Not significant,0.458
+59150443,0.023,NA,Not significant,0.395
+59150444,0,NA,Not significant,0.663
+59150445,0.144,NA,High-high (hotspot),0.006
+59150446,0.573,"Priority, sensitive to weights",Not significant,0.115
+59150447,0.998,Robust priority,Not significant,0.109
+59150448,0,NA,Not significant,0.062
+59150449,0.029,NA,Not significant,0.06
+59150450,0,NA,Not significant,0.085
+59150451,0.265,NA,Not significant,0.702
+59150452,0.131,NA,Not significant,0.873
+59150453,0.083,NA,Not significant,0.669
+59150454,0.39,"Priority, sensitive to weights",Not significant,0.398
+59150455,0.519,"Priority, sensitive to weights",Not significant,0.397
+59150457,0.076,NA,Not significant,0.484
+59150459,0.515,"Priority, sensitive to weights",Not significant,0.851
+59150460,0.118,NA,Not significant,0.795
+59150461,0,NA,Not significant,0.646
+59150462,0.159,NA,Not significant,0.371
+59150463,0.015,NA,Not significant,0.767
+59150465,0.003,NA,Not significant,0.772
+59150466,0.008,NA,Not significant,NA
+59150468,0.205,NA,Not significant,0.569
+59150469,0.249,NA,Not significant,0.377
+59150470,0.118,NA,Not significant,0.373
+59150471,0,NA,Not significant,0.515
+59150472,0,NA,Not significant,0.277
+59150473,0,NA,Not significant,0.351
+59150474,0.037,NA,Not significant,0.714
+59150475,0.684,"Priority, sensitive to weights",Not significant,0.777
+59150476,0.001,NA,Not significant,0.99
+59150477,0,NA,Not significant,0.786
+59150478,0,NA,Not significant,0.908
+59150479,0.031,NA,Not significant,0.939
+59150480,0.033,NA,Not significant,0.679
+59150481,0.136,NA,Not significant,0.715
+59150482,0.002,NA,Not significant,0.772
+59150483,0.073,NA,Not significant,0.304
+59150484,0.274,NA,Not significant,0.594
+59150485,0,NA,Not significant,0.145
+59150486,0,NA,Not significant,0.257
+59150487,0,NA,High-high (hotspot),0.032
+59150488,0.696,"Priority, sensitive to weights",High-high (hotspot),0.026
+59150489,0,NA,High-high (hotspot),0.003
+59150490,0,NA,Not significant,0.196
+59150491,0.953,Robust priority,Not significant,0.266
+59150492,0,NA,Not significant,0.495
+59150493,0.569,"Priority, sensitive to weights",High-high (hotspot),0.032
+59150494,0,NA,Not significant,0.26
+59150495,0.062,NA,Outlier,0.009
+59150496,0.56,"Priority, sensitive to weights",Not significant,0.641
+59150497,0.567,"Priority, sensitive to weights",Not significant,0.925
+59150498,0.554,"Priority, sensitive to weights",Not significant,0.345
+59150499,0,NA,High-high (hotspot),0.041
+59150500,0.255,NA,Not significant,0.124
+59150503,0.949,Robust priority,High-high (hotspot),0.032
+59150504,0,NA,High-high (hotspot),0.03
+59150505,0,NA,Not significant,0.591
+59150506,0,NA,Not significant,0.467
+59150507,0,NA,Not significant,0.689
+59150508,0,NA,Not significant,0.753
+59150509,0,NA,Not significant,0.763
+59150510,0,NA,Not significant,0.403
+59150511,0,NA,Not significant,0.305
+59150512,0,NA,Not significant,0.366
+59150513,0,NA,Not significant,0.928
+59150514,0,NA,Not significant,0.461
+59150515,0,NA,Not significant,0.373
+59150516,0,NA,Not significant,0.614
+59150517,0,NA,Not significant,0.551
+59150518,0,NA,Not significant,0.731
+59150519,0,NA,Not significant,0.081
+59150520,0,NA,High-high (hotspot),0.009
+59150521,0,NA,Not significant,0.259
+59150522,0.155,NA,Not significant,0.565
+59150523,0,NA,Not significant,0.638
+59150524,0,NA,Not significant,0.593
+59150526,0.389,"Priority, sensitive to weights",Not significant,0.824
+59150527,0.109,NA,Not significant,0.325
+59150529,0,NA,Not significant,0.736
+59150530,0.173,NA,Not significant,0.725
+59150531,0,NA,Not significant,0.811
+59150534,0,NA,Not significant,0.392
+59150535,0,NA,Not significant,NA
+59150536,0,NA,Not significant,0.479
+59150537,0,NA,Not significant,0.438
+59150538,0,NA,Not significant,0.36
+59150539,0,NA,Not significant,0.856
+59150540,0,NA,Not significant,0.268
+59150541,0,NA,Not significant,0.624
+59150542,0,NA,Not significant,0.065
+59150543,0.605,"Priority, sensitive to weights",High-high (hotspot),0.026
+59150544,0.977,Robust priority,High-high (hotspot),0.014
+59150545,0,NA,Not significant,0.126
+59150546,0,NA,High-high (hotspot),0.023
+59150547,0,NA,Not significant,NA
+59150548,0,NA,Not significant,0.332
+59150549,0,NA,Not significant,0.208
+59150550,0,NA,Not significant,0.067
+59150551,0,NA,Not significant,0.911
+59150552,0,NA,Not significant,0.38
+59150553,0,NA,Not significant,0.319
+59150554,0,NA,Outlier,0.038
+59150555,0,NA,High-high (hotspot),0.039
+59150556,0,NA,Not significant,0.098
+59150557,0,NA,Not significant,0.234
+59150558,0,NA,High-high (hotspot),0.021
+59150559,0,NA,Not significant,0.523
+59150560,0,NA,Not significant,0.081
+59150561,0,NA,Not significant,0.976
+59150562,0,NA,Not significant,0.99
+59150563,0.895,Robust priority,High-high (hotspot),0.002
+59150564,0,NA,High-high (hotspot),0.022
+59150565,0,NA,Not significant,0.195
+59150566,0,NA,High-high (hotspot),0.001
+59150567,0,NA,Not significant,0.051
+59150568,0,NA,High-high (hotspot),0.002
+59150569,0.976,Robust priority,High-high (hotspot),0.013
+59150570,0.991,Robust priority,High-high (hotspot),0.011
+59150571,0,NA,Not significant,0.897
+59150572,0,NA,Not significant,0.68
+59150573,0,NA,Not significant,0.555
+59150575,0,NA,Not significant,0.709
+59150577,0,NA,Not significant,0.618
+59150578,0,NA,Not significant,0.928
+59150579,0,NA,Not significant,0.405
+59150580,0,NA,Not significant,0.986
+59150581,0,NA,Not significant,0.917
+59150582,0,NA,Not significant,0.965
+59150583,0,NA,Not significant,0.956
+59150584,0,NA,Not significant,0.873
+59150585,0,NA,Not significant,0.781
+59150586,0,NA,Not significant,0.642
+59150587,0,NA,Not significant,0.659
+59150588,0,NA,Not significant,0.814
+59150589,0,NA,Not significant,0.784
+59150590,0,NA,Not significant,0.913
+59150591,0,NA,Not significant,0.425
+59150592,0,NA,Not significant,0.512
+59150593,0,NA,Not significant,0.25
+59150594,0,NA,Not significant,0.797
+59150595,0,NA,Not significant,0.8
+59150596,0,NA,Not significant,0.751
+59150597,0,NA,Not significant,0.708
+59150598,0,NA,Not significant,0.9
+59150599,0,NA,Not significant,0.643
+59150600,0,NA,Not significant,0.512
+59150601,0,NA,Not significant,0.695
+59150602,0,NA,Not significant,0.054
+59150603,0,NA,Not significant,NA
+59150604,0,NA,Not significant,0.346
+59150605,0,NA,Not significant,0.54
+59150606,0,NA,Not significant,0.48
+59150607,0,NA,Not significant,0.277
+59150608,0,NA,Not significant,0.557
+59150609,0,NA,Not significant,0.411
+59150610,0,NA,Not significant,0.667
+59150611,0,NA,Not significant,0.405
+59150612,0,NA,Not significant,0.273
+59150613,0,NA,Not significant,0.536
+59150614,0,NA,Not significant,0.736
+59150615,0,NA,Not significant,0.746
+59150616,0,NA,Not significant,0.602
+59150617,0,NA,Not significant,0.587
+59150618,0,NA,Not significant,0.677
+59150619,0.093,NA,Not significant,0.714
+59150620,0,NA,Not significant,0.577
+59150621,0.365,NA,Not significant,0.106
+59150622,0.117,NA,Not significant,0.846
+59150623,0.048,NA,Not significant,0.941
+59150624,0.143,NA,Not significant,0.997
+59150625,0,NA,Not significant,0.724
+59150626,0,NA,Not significant,0.904
+59150627,0,NA,Not significant,0.879
+59150628,0.148,NA,Not significant,0.946
+59150629,0.11,NA,Not significant,0.193
+59150633,0.215,NA,Not significant,0.92
+59150634,0.094,NA,Not significant,0.177
+59150635,0,NA,Not significant,0.212
+59150636,0,NA,Not significant,0.372
+59150637,0,NA,Not significant,0.288
+59150638,0.184,NA,Not significant,0.287
+59150639,0,NA,Not significant,0.199
+59150640,0.946,Robust priority,Not significant,0.23
+59150641,0,NA,Not significant,0.504
+59150642,0.152,NA,Not significant,0.139
+59150643,0,NA,Not significant,0.815
+59150644,0.505,"Priority, sensitive to weights",Not significant,0.37
+59150645,0,NA,Not significant,0.486
+59150646,0.278,NA,Not significant,0.134
+59150647,0,NA,Not significant,0.367
+59150648,0,NA,Not significant,0.947
+59150649,0.043,NA,Not significant,0.307
+59150650,0,NA,Not significant,0.743
+59150651,0,NA,Not significant,0.571
+59150652,0,NA,Not significant,0.522
+59150653,0,NA,Not significant,0.447
+59150654,0,NA,Not significant,0.939
+59150655,0,NA,Not significant,0.963
+59150656,0,NA,Not significant,0.485
+59150657,0,NA,Not significant,0.862
+59150658,0,NA,Not significant,0.356
+59150659,0,NA,Not significant,0.996
+59150660,0,NA,Not significant,0.657
+59150661,0,NA,Not significant,0.948
+59150662,0,NA,Not significant,0.87
+59150663,0,NA,Not significant,0.777
+59150664,0,NA,Not significant,0.573
+59150665,0,NA,Not significant,0.921
+59150666,0,NA,Not significant,0.849
+59150667,0,NA,Not significant,0.215
+59150668,0,NA,Not significant,0.068
+59150669,0,NA,Not significant,0.606
+59150670,0,NA,Not significant,0.132
+59150671,0.562,"Priority, sensitive to weights",Not significant,0.704
+59150672,0,NA,Not significant,0.194
+59150673,0,NA,Not significant,0.544
+59150674,0,NA,Not significant,0.248
+59150675,0,NA,Not significant,0.781
+59150676,0,NA,Not significant,0.371
+59150677,0,NA,Not significant,0.372
+59150678,0,NA,Not significant,0.591
+59150679,0,NA,Not significant,0.231
+59150680,0,NA,Not significant,0.776
+59150681,0,NA,Not significant,0.907
+59150682,0,NA,Not significant,0.421
+59150683,0,NA,Not significant,0.51
+59150684,0,NA,Not significant,0.427
+59150685,0,NA,Not significant,0.861
+59150686,0,NA,Not significant,0.49
+59150687,0.002,NA,Not significant,0.667
+59150688,0,NA,Not significant,0.368
+59150689,0,NA,Not significant,0.908
+59150690,0,NA,Not significant,0.287
+59150691,0,NA,Not significant,0.088
+59150692,0,NA,Low-low,0.039
+59150693,0,NA,Not significant,0.637
+59150694,0,NA,Low-low,0.024
+59150695,0,NA,Low-low,0.024
+59150696,0,NA,Low-low,0.035
+59150697,0,NA,Outlier,0.049
+59150698,0,NA,Not significant,0.323
+59150699,0,NA,Not significant,0.41
+59150700,0,NA,Not significant,0.642
+59150701,0,NA,Not significant,0.284
+59150702,0,NA,Not significant,0.754
+59150703,0,NA,Not significant,NA
+59150704,0,NA,Not significant,0.577
+59150705,0.009,NA,Not significant,0.241
+59150706,0.058,NA,Not significant,0.537
+59150707,0.146,NA,Not significant,0.812
+59150708,0.045,NA,Not significant,0.765
+59150709,0.021,NA,Not significant,0.95
+59150710,0,NA,Not significant,0.622
+59150711,0.022,NA,Not significant,0.399
+59150712,0.093,NA,Not significant,0.992
+59150713,0,NA,Not significant,0.946
+59150714,0,NA,Not significant,0.956
+59150715,0,NA,Not significant,0.601
+59150716,0.512,"Priority, sensitive to weights",Not significant,0.703
+59150717,0,NA,Not significant,0.514
+59150718,0,NA,Not significant,0.493
+59150719,0,NA,Not significant,0.623
+59150720,0,NA,Not significant,0.743
+59150721,0,NA,Not significant,0.879
+59150722,0.171,NA,Not significant,0.717
+59150723,0,NA,Not significant,0.55
+59150724,0,NA,Not significant,0.613
+59150725,0,NA,Not significant,0.557
+59150726,0,NA,Not significant,0.42
+59150727,0,NA,Not significant,0.946
+59150728,0,NA,Not significant,0.744
+59150729,0,NA,Not significant,0.536
+59150730,0,NA,Not significant,0.534
+59150731,0,NA,Not significant,0.244
+59150732,0,NA,Not significant,0.247
+59150733,0,NA,Not significant,0.217
+59150734,0,NA,Not significant,0.054
+59150737,0,NA,Not significant,0.107
+59150738,0,NA,Not significant,0.241
+59150739,0,NA,Not significant,0.083
+59150740,0,NA,Not significant,0.071
+59150741,0,NA,Not significant,0.21
+59150742,0,NA,Not significant,0.73
+59150743,0,NA,Not significant,0.631
+59150744,0,NA,Not significant,0.596
+59150745,0,NA,Not significant,0.166
+59150746,0,NA,Not significant,0.069
+59150747,0.622,"Priority, sensitive to weights",Not significant,0.942
+59150748,0.168,NA,Not significant,0.791
+59150749,0,NA,Outlier,0.037
+59150750,0.033,NA,High-high (hotspot),0.028
+59150751,1,Robust priority,High-high (hotspot),0.001
+59150752,0,NA,Not significant,0.067
+59150753,0,NA,Outlier,0.014
+59150754,0,NA,High-high (hotspot),0.001
+59150755,0,NA,High-high (hotspot),0.001
+59150756,0.659,"Priority, sensitive to weights",High-high (hotspot),0.002
+59150757,0.926,Robust priority,High-high (hotspot),0.001
+59150758,1,Robust priority,High-high (hotspot),0.001
+59150759,0.897,Robust priority,High-high (hotspot),0.001
+59150760,0.996,Robust priority,High-high (hotspot),0.001
+59150761,0.823,Robust priority,Not significant,NA
+59150762,1,Robust priority,High-high (hotspot),0.002
+59150763,0.734,"Priority, sensitive to weights",High-high (hotspot),0.001
+59150777,0.016,NA,Not significant,0.697
+59150779,0.065,NA,Not significant,0.082
+59150782,0.056,NA,Not significant,0.126
+59150784,0.771,"Priority, sensitive to weights",Not significant,0.165
+59150785,0.49,NA,Not significant,0.188
+59150786,0.035,NA,Not significant,0.176
+59150787,0,NA,Not significant,0.057
+59150788,0.905,Robust priority,Not significant,0.288
+59150790,0.091,NA,Not significant,0.057
+59150791,0.529,"Priority, sensitive to weights",Not significant,0.331
+59150792,0.252,NA,High-high (hotspot),0.015
+59150793,0.972,Robust priority,Not significant,0.268
+59150795,0.599,"Priority, sensitive to weights",High-high (hotspot),0.021
+59150816,0,NA,Not significant,0.247
+59150817,0,NA,Not significant,0.352
+59150819,0.241,NA,Not significant,0.05
+59150820,0,NA,High-high (hotspot),0.034
+59150821,0,NA,High-high (hotspot),0.016
+59150822,0.184,NA,High-high (hotspot),0.026
+59150823,0.47,NA,High-high (hotspot),0.006
+59150824,0,NA,High-high (hotspot),0.012
+59150827,0.838,Robust priority,High-high (hotspot),0.022
+59150828,0,NA,High-high (hotspot),0.019
+59150831,0.855,Robust priority,Not significant,0.114
+59150832,0.594,"Priority, sensitive to weights",Not significant,NA
+59150837,0,NA,Not significant,0.052
+59150840,0,NA,Not significant,0.055
+59150841,0.664,"Priority, sensitive to weights",High-high (hotspot),0.001
+59150845,0,NA,Not significant,0.057
+59150846,0,NA,Not significant,0.056
+59150850,0.398,"Priority, sensitive to weights",High-high (hotspot),0.038
+59150859,0,NA,High-high (hotspot),0.004
+59150861,0,NA,High-high (hotspot),0.011
+59150863,0.83,Robust priority,High-high (hotspot),0.01
+59150864,0,NA,High-high (hotspot),0.007
+59150865,0,NA,High-high (hotspot),0.015
+59150866,0,NA,High-high (hotspot),0.006
+59150871,0,NA,Not significant,0.708
+59150872,0,NA,Not significant,NA
+59150873,0,NA,Not significant,0.785
+59150874,0,NA,Not significant,0.585
+59150875,0.367,NA,Not significant,0.597
+59150876,0.19,NA,Not significant,0.392
+59150877,0,NA,Not significant,0.267
+59150878,0,NA,Not significant,0.269
+59150879,0,NA,Not significant,0.558
+59150880,0,NA,Not significant,0.638
+59150881,0,NA,Not significant,0.233
+59150882,0,NA,Not significant,0.53
+59150883,0,NA,Outlier,0.027
+59150884,0,NA,Not significant,0.673
+59150885,0,NA,Not significant,0.896
+59150886,0,NA,Not significant,0.113
+59150887,0,NA,Not significant,0.905
+59150888,0,NA,Not significant,NA
+59150889,0,NA,Not significant,0.928
+59150890,0,NA,Not significant,0.962
+59150891,0,NA,Not significant,0.985
+59150892,0,NA,Not significant,0.84
+59150893,0,NA,Not significant,0.514
+59150894,0,NA,Not significant,0.265
+59150895,0,NA,Not significant,0.851
+59150896,0,NA,Not significant,0.726
+59150897,0,NA,Not significant,0.853
+59150898,0,NA,Not significant,0.929
+59150899,0,NA,Not significant,0.449
+59150900,0,NA,Not significant,0.7
+59150901,0,NA,Not significant,0.7
+59150902,0,NA,Not significant,0.443
+59150903,0,NA,Not significant,0.549
+59150904,0,NA,Not significant,0.319
+59150905,0,NA,Not significant,0.794
+59150906,0,NA,Not significant,0.636
+59150907,0,NA,Not significant,0.944
+59150908,0,NA,Not significant,0.48
+59150909,0,NA,Not significant,0.337
+59150910,0,NA,Not significant,NA
+59150911,0,NA,Not significant,0.159
+59150912,0,NA,Not significant,0.833
+59150913,0,NA,Not significant,0.486
+59150914,0,NA,Not significant,0.295
+59150915,0,NA,Not significant,0.892
+59150916,0,NA,Not significant,0.478
+59150917,0,NA,Not significant,0.884
+59150918,0,NA,Not significant,NA
+59150919,0,NA,Not significant,0.447
+59150920,0,NA,Not significant,0.892
+59150922,0,NA,Not significant,0.635
+59150923,0,NA,Not significant,0.548
+59150924,0,NA,Not significant,0.246
+59150925,0,NA,Not significant,0.557
+59150926,0,NA,Not significant,0.66
+59150927,0,NA,Not significant,0.926
+59150928,0,NA,Not significant,0.995
+59150929,0,NA,Not significant,0.604
+59150930,0,NA,Not significant,0.914
+59150931,0,NA,Not significant,0.656
+59150932,0,NA,Not significant,0.814
+59150933,0,NA,Not significant,0.882
+59150934,0,NA,Not significant,0.904
+59150935,0,NA,Not significant,0.595
+59150936,0,NA,Not significant,0.127
+59150938,0,NA,Not significant,0.581
+59150939,0,NA,Not significant,0.62
+59150942,0,NA,Not significant,0.279
+59150945,0,NA,Not significant,0.082
+59150952,0,NA,Not significant,0.577
+59150953,0,NA,Not significant,0.17
+59150954,0,NA,Not significant,0.757
+59150955,0,NA,Not significant,0.44
+59150956,0,NA,Not significant,0.257
+59150957,0,NA,Not significant,0.472
+59150958,0,NA,Not significant,0.734
+59150959,0,NA,Not significant,0.395
+59150960,0,NA,Not significant,0.211
+59150961,0,NA,Not significant,0.248
+59150962,0,NA,Not significant,0.986
+59150963,0,NA,Not significant,0.272
+59150964,0,NA,Not significant,0.745
+59150965,0,NA,Not significant,0.144
+59150966,0,NA,Not significant,0.798
+59150967,0,NA,Not significant,0.76
+59150968,0,NA,Not significant,0.343
+59150969,0,NA,Not significant,0.798
+59150970,0,NA,Not significant,0.653
+59150971,0,NA,Not significant,0.306
+59150972,0,NA,Not significant,0.135
+59150973,0,NA,Not significant,0.274
+59150974,0,NA,Not significant,0.769
+59150975,0,NA,Not significant,0.99
+59150976,0,NA,Not significant,0.829
+59150977,0,NA,Not significant,0.827
+59150978,0,NA,Not significant,0.771
+59150979,0,NA,Not significant,0.163
+59150980,0,NA,Not significant,0.674
+59150981,0,NA,Not significant,0.68
+59150982,0,NA,Not significant,0.975
+59150983,0,NA,Not significant,0.645
+59150984,0,NA,Not significant,0.966
+59150985,0,NA,Not significant,0.748
+59150986,0,NA,Not significant,0.399
+59150987,0,NA,Not significant,0.056
+59150992,0.174,NA,Not significant,0.202
+59150993,0,NA,Not significant,0.526
+59150994,0.031,NA,Not significant,0.287
+59150995,0,NA,Not significant,0.51
+59150996,0.005,NA,Not significant,0.33
+59150997,0,NA,Not significant,0.312
+59150998,0.007,NA,Not significant,0.909
+59151002,0,NA,High-high (hotspot),0.006
+59151008,0.926,Robust priority,High-high (hotspot),0.002
+59151013,0,NA,Not significant,NA
+59151014,0,NA,Not significant,0.526
+59151015,0,NA,High-high (hotspot),0.002
+59151016,0,NA,High-high (hotspot),0.002
+59151017,0,NA,Not significant,0.417
+59151018,0,NA,Not significant,0.503
+59151019,0,NA,Not significant,0.22
+59151020,0,NA,Outlier,0.024
+59151022,0,NA,Not significant,0.194
+59151023,0,NA,Not significant,0.512
+59151024,0,NA,Not significant,0.563
+59151025,0,NA,Not significant,0.635
+59151026,0,NA,Not significant,0.844
+59151027,0,NA,Not significant,0.929
+59151028,0,NA,Not significant,0.57
+59151029,0,NA,Not significant,0.969
+59151030,0,NA,Not significant,0.958
+59151031,0,NA,Not significant,0.51
+59151032,0,NA,Not significant,0.21
+59151033,0,NA,Not significant,0.492
+59151034,0,NA,Not significant,0.7
+59151035,0,NA,Not significant,0.233
+59151036,0,NA,Low-low,0.041
+59151037,0,NA,Not significant,0.249
+59151038,0,NA,Not significant,0.153
+59151039,0,NA,Not significant,0.648
+59151040,0.003,NA,Not significant,0.187
+59151041,0,NA,Not significant,0.254
+59151042,0,NA,Not significant,0.338
+59151043,0,NA,Not significant,0.499
+59151044,0,NA,Not significant,NA
+59151045,0,NA,Not significant,0.673
+59151046,0,NA,Not significant,0.353
+59151048,0,NA,High-high (hotspot),0.006
+59151049,0,NA,Not significant,0.53
+59151050,0,NA,Not significant,0.642
+59151051,0.687,"Priority, sensitive to weights",Not significant,0.651
+59151053,0,NA,Not significant,0.101
+59151057,0,NA,Not significant,0.532
+59151058,0.528,"Priority, sensitive to weights",High-high (hotspot),0.001
+59151059,0,NA,Not significant,NA
+59151061,0,NA,Not significant,0.89
+59151062,0,NA,Not significant,0.946
+59151063,0,NA,Not significant,0.803
+59151064,0,NA,Not significant,0.636
+59151065,0,NA,Not significant,0.967
+59151066,0,NA,Not significant,0.898
+59151067,0.007,NA,Not significant,NA
+59151068,0,NA,Not significant,0.123
+59151072,0,NA,Not significant,0.671
+59151073,0,NA,Not significant,0.574
+59151074,0,NA,Not significant,0.293
+59151075,0,NA,Not significant,0.51
+59151076,0,NA,Not significant,0.486
+59151077,0,NA,Not significant,0.601
+59151078,0,NA,Not significant,0.445
+59151079,0.011,NA,Not significant,0.629
+59151080,0,NA,Not significant,0.336
+59151081,0,NA,Not significant,0.528
+59151082,0,NA,Not significant,0.919
+59151083,0,NA,High-high (hotspot),0.019
+59151084,0,NA,Not significant,0.355
+59151085,0,NA,Not significant,0.732
+59151086,0,NA,Not significant,0.696
+59151087,0.013,NA,Not significant,0.394
+59151088,0,NA,Not significant,0.478
+59151089,0,NA,Not significant,0.483
+59151090,0,NA,Not significant,0.228
+59151091,0,NA,Not significant,NA
+59151092,0,NA,Not significant,0.095
+59151093,0,NA,Not significant,0.548
+59151094,0,NA,Not significant,0.409
+59151095,0,NA,Not significant,0.063
+59151097,0,NA,Not significant,0.793
+59151098,0.054,NA,Not significant,0.937
+59151099,0,NA,Not significant,0.151
+59151100,0,NA,Not significant,0.187
+59151101,0,NA,Not significant,0.646
+59151102,0,NA,Not significant,0.056
+59151103,0,NA,Not significant,0.343
+59151104,0,NA,Not significant,NA
+59151105,0,NA,Not significant,0.137
+59151106,0,NA,Not significant,NA
+59151107,0,NA,Not significant,0.125
+59151108,0,NA,Not significant,0.435
+59151112,0,NA,Not significant,0.342
+59151113,0,NA,Not significant,0.624
+59151116,0,NA,Not significant,0.828
+59151117,0,NA,Not significant,0.288
+59151118,0,NA,Not significant,0.37
+59151121,0,NA,Not significant,0.352
+59151122,0,NA,Not significant,NA
+59151123,0,NA,Not significant,0.517
+59151124,0,NA,Not significant,0.188
+59151125,0,NA,Not significant,0.45
+59151126,0,NA,Not significant,0.452
+59151127,0.376,NA,Not significant,0.056
+59151128,0.219,NA,Not significant,0.491
+59151129,0.6,"Priority, sensitive to weights",Not significant,0.797
+59151130,0,NA,Not significant,0.776
+59151131,0,NA,Not significant,0.559
+59151132,0,NA,Not significant,0.419
+59151133,0,NA,Not significant,0.439
+59151134,0,NA,Not significant,0.282
+59151135,0,NA,Not significant,0.245
+59151136,0,NA,Outlier,0.043
+59151137,0.244,NA,High-high (hotspot),0.04
+59151138,0.656,"Priority, sensitive to weights",High-high (hotspot),0.004
+59151139,1,Robust priority,High-high (hotspot),0.004
+59151141,0,NA,High-high (hotspot),0.004
+59151142,0,NA,Not significant,0.094
+59151143,0,NA,High-high (hotspot),0.048
+59151145,0,NA,Not significant,0.33
+59151146,0,NA,Not significant,0.056
+59151147,0.389,"Priority, sensitive to weights",Not significant,0.22
+59151148,0,NA,Not significant,0.294
+59151149,0,NA,Not significant,0.199
+59151150,0,NA,Not significant,0.37
+59151151,0.3,NA,Not significant,0.857
+59151152,0,NA,Not significant,0.681
+59151153,0,NA,Not significant,0.647
+59151154,0,NA,Not significant,0.55
+59151155,0,NA,Not significant,NA
+59151156,0,NA,Not significant,0.815
+59151157,0,NA,Not significant,0.971
+59151158,0,NA,Not significant,0.662
+59151159,0,NA,Not significant,0.963
+59151160,0,NA,Not significant,0.452
+59151161,0,NA,Not significant,0.727
+59151162,0,NA,Not significant,0.419
+59151163,0,NA,Not significant,0.709
+59151164,0,NA,Not significant,0.403
+59151165,0,NA,Not significant,NA
+59151166,0,NA,Not significant,0.449
+59151167,0,NA,Not significant,0.384
+59151168,0,NA,Not significant,0.432
+59151169,0,NA,Not significant,0.759
+59151170,0,NA,Not significant,0.111
+59151171,0,NA,Not significant,0.897
+59151172,0,NA,Not significant,0.453
+59151173,0,NA,Not significant,0.616
+59151174,0,NA,Not significant,0.886
+59151175,0,NA,Not significant,0.645
+59151176,0.013,NA,Not significant,0.482
+59151177,0,NA,Not significant,0.449
+59151178,0,NA,Not significant,0.54
+59151179,0,NA,Not significant,0.451
+59151180,0,NA,Not significant,0.805
+59151182,0,NA,Not significant,0.882
+59151195,0,NA,Not significant,NA
+59151196,0,NA,Not significant,NA
+59151197,0,NA,Not significant,0.724
+59151198,0.405,"Priority, sensitive to weights",Not significant,0.853
+59151199,0,NA,Not significant,0.841
+59151200,0.007,NA,Not significant,0.47
+59151201,0,NA,Not significant,0.558
+59151202,0.023,NA,Not significant,0.479
+59151203,0,NA,Not significant,0.312
+59151204,0.028,NA,Not significant,0.121
+59151205,0.022,NA,Not significant,0.925
+59151206,0,NA,Not significant,0.461
+59151207,0,NA,Not significant,0.808
+59151208,0.324,"Priority, sensitive to weights",Not significant,0.485
+59151209,0,NA,Not significant,0.194
+59151211,0.148,NA,Not significant,0.443
+59151213,0,NA,Not significant,0.898
+59151214,0,NA,Not significant,0.142
+59151215,0,NA,Not significant,0.638
+59151216,0,NA,Outlier,0.032
+59151217,0,NA,Not significant,0.553
+59151219,0,NA,Not significant,0.694
+59151220,0,NA,Not significant,0.916
+59151221,0,NA,Not significant,0.349
+59151222,0.077,NA,Not significant,0.807
+59151223,0.063,NA,Not significant,0.222
+59151224,0,NA,Not significant,0.305
+59151225,0.04,NA,Not significant,0.837
+59151226,0.124,NA,Not significant,0.533
+59151227,0.042,NA,Not significant,0.897
+59151228,0,NA,Not significant,0.485
+59151229,0,NA,Not significant,0.751
+59151230,0,NA,Not significant,0.385
+59151231,0,NA,Not significant,0.952
+59151234,0,NA,Not significant,0.729
+59151236,0,NA,Not significant,NA
+59151351,0,NA,Not significant,0.71
+59151352,0,NA,Not significant,0.624
+59151353,0,NA,Not significant,0.339
+59151354,0.025,NA,Not significant,0.698
+59151355,0,NA,Not significant,0.91
+59151356,0.016,NA,Not significant,0.173
+59151357,0,NA,Not significant,0.552
+59151358,0.092,NA,Not significant,0.733
+59151359,0,NA,Not significant,0.65
+59151360,0.233,NA,Not significant,0.884
+59151361,0,NA,Not significant,0.632
+59151362,0.083,NA,Not significant,0.456
+59151363,0.081,NA,Not significant,0.842
+59151364,0.197,NA,Not significant,0.842
+59151365,0.237,NA,Not significant,0.63
+59151366,0,NA,High-high (hotspot),0.046
+59151367,0.004,NA,Not significant,0.515
+59151368,0.271,NA,Not significant,0.607
+59151369,0,NA,Not significant,0.605
+59151370,0.215,NA,Not significant,0.741
+59151371,0.004,NA,Not significant,0.709
+59151372,0,NA,Not significant,0.816
+59151373,0,NA,Not significant,0.761
+59151407,0.068,NA,Not significant,0.217
+59151408,0,NA,Not significant,0.924
+59151409,0.32,NA,Not significant,0.779
+59151410,0.009,NA,Not significant,0.222
+59151411,0.053,NA,Not significant,0.442
+59151412,0.148,NA,Not significant,0.496
+59151413,0.506,"Priority, sensitive to weights",High-high (hotspot),0.031
+59151414,0.552,"Priority, sensitive to weights",Not significant,0.124
+59151415,0.315,NA,Not significant,0.083
+59151416,0,NA,Not significant,0.077
+59151417,0,NA,High-high (hotspot),0.046
+59151418,0.941,Robust priority,Not significant,0.063
+59151419,0,NA,Not significant,0.184
+59151420,0,NA,Not significant,0.336
+59151423,0.107,NA,Not significant,0.697
+59151424,0,NA,Not significant,0.94
+59151425,0,NA,Not significant,0.707
+59151426,0,NA,Not significant,0.248
+59151427,0,NA,Not significant,0.543
+59151428,0,NA,Not significant,0.308
+59151429,0,NA,Not significant,0.747
+59151430,0,NA,Not significant,0.788
+59151432,0,NA,Not significant,0.986
+59151433,0,NA,Not significant,0.938
+59151434,0,NA,Not significant,0.491
+59151435,0,NA,Not significant,0.875
+59151436,0,NA,Not significant,0.259
+59151437,0,NA,Not significant,0.525
+59151438,0.093,NA,Not significant,0.562
+59151439,0.422,"Priority, sensitive to weights",High-high (hotspot),0.016
+59151440,0,NA,Not significant,0.104
+59151441,0.322,NA,High-high (hotspot),0.012
+59151442,0,NA,Not significant,0.222
+59151443,0.434,"Priority, sensitive to weights",Not significant,0.296
+59151444,0,NA,Not significant,0.666
+59151448,0,NA,Not significant,0.478
+59151449,0.925,Robust priority,Not significant,0.226
+59151450,0,NA,Not significant,0.133
+59151451,0,NA,Not significant,0.627
+59151452,0,NA,Not significant,0.743
+59151453,0,NA,Not significant,0.399
+59151454,0.001,NA,Not significant,0.802
+59151455,0,NA,Not significant,0.777
+59151456,0,NA,Not significant,0.245
+59151457,0.139,NA,Not significant,0.333
+59151458,0.079,NA,Not significant,0.32
+59151459,0.026,NA,Not significant,0.933
+59151460,0,NA,Not significant,0.397
+59151461,0.209,NA,Not significant,0.727
+59151463,0,NA,Not significant,0.072
+59151464,0.004,NA,Not significant,1
+59151465,0.089,NA,Not significant,0.134
+59151467,0,NA,Not significant,0.775
+59151469,0,NA,Not significant,0.585
+59151470,0.307,NA,Not significant,0.778
+59151471,0.13,NA,Not significant,0.082
+59151472,1,Robust priority,Not significant,0.337
+59151473,0.083,NA,Outlier,0.017
+59151474,0.092,NA,Not significant,0.647
+59151475,0,NA,Not significant,0.613
+59151476,0,NA,Not significant,0.799
+59151477,0.039,NA,Not significant,0.812
+59151478,0,NA,High-high (hotspot),0.042
+59151479,0.866,Robust priority,Not significant,0.705
+59151483,0.002,NA,Not significant,0.295
+59151484,0.206,NA,Not significant,0.227
+59151485,0,NA,High-high (hotspot),0.002
+59151486,1,Robust priority,Not significant,0.91
+59151733,0,NA,Low-low,0.001
+59151734,0,NA,Low-low,0.001
+59151735,0,NA,Not significant,0.079
+59151736,0,NA,Not significant,0.176
+59151737,0,NA,Not significant,0.077
+59151738,0,NA,Not significant,NA
+59151739,0,NA,Not significant,0.501
+59151741,0,NA,Not significant,0.567
+59151742,0,NA,Not significant,0.949
+59151743,0,NA,Not significant,0.685
+59151744,0,NA,Not significant,0.957
+59151745,0,NA,Not significant,0.589
+59151746,0,NA,Not significant,0.865
+59151747,0,NA,Not significant,0.813
+59151748,0,NA,Not significant,0.545
+59151749,0,NA,Not significant,0.424
+59151750,0,NA,Not significant,0.798
+59151751,0,NA,Not significant,0.595
+59151752,0,NA,Not significant,0.462
+59151753,0,NA,Not significant,0.465
+59151756,0,NA,Not significant,0.055
+59151757,0,NA,Low-low,0.035
+59151758,0,NA,Not significant,0.189
+59151759,0,NA,Not significant,0.409
+59151760,0,NA,Not significant,0.252
+59151761,0,NA,Not significant,NA
+59151762,0,NA,Low-low,0.005
+59151763,0,NA,Low-low,0.002
+59151764,0,NA,Low-low,0.006
+59151765,0,NA,Not significant,NA
+59151766,0,NA,Not significant,0.274
+59151767,0,NA,Low-low,0.001
+59151768,0,NA,Low-low,0.019
+59151769,0,NA,Low-low,0.001
+59151770,0,NA,Low-low,0.029
+59151771,0,NA,Low-low,0.007
+59151772,0,NA,Not significant,NA
+59152813,0,NA,Low-low,0.009
+59152814,0,NA,Low-low,0.02
+59152816,0,NA,Not significant,0.529
+59152817,0,NA,Not significant,0.276
+59152941,0,NA,Not significant,0.217
+59152942,0,NA,Not significant,0.427
+59152943,0,NA,Not significant,NA
+59152944,0,NA,Not significant,NA
+59152945,0,NA,Not significant,0.886
+59152946,0,NA,Not significant,0.509
+59153075,0,NA,Not significant,0.794
+59153076,0.066,NA,Not significant,NA
+59153077,0,NA,Not significant,0.443
+59153078,0,NA,Not significant,0.924
+59153079,0.042,NA,Not significant,0.749
+59153080,0.08,NA,Not significant,0.694
+59153081,0.016,NA,Not significant,0.548
+59153082,0,NA,Not significant,0.676
+59153083,0,NA,Not significant,0.856
+59153084,0,NA,Not significant,0.798
+59153085,0.196,NA,Not significant,0.557
+59153086,0.025,NA,Not significant,0.486
+59153087,0.001,NA,Not significant,0.797
+59153088,0.078,NA,Not significant,0.593
+59153089,0.379,"Priority, sensitive to weights",Not significant,0.533
+59153090,0,NA,Not significant,0.753
+59153091,0.175,NA,Not significant,0.339
+59153092,0.266,NA,Not significant,0.902
+59153093,0.004,NA,Not significant,0.658
+59153094,0,NA,Not significant,0.865
+59153095,0.026,NA,Not significant,0.951
+59153096,0,NA,Not significant,0.24
+59153097,0.629,"Priority, sensitive to weights",Not significant,0.338
+59153098,0.14,NA,Not significant,0.125
+59153099,0,NA,Not significant,0.498
+59153102,0,NA,Not significant,0.556
+59153103,0,NA,Not significant,0.723
+59153104,0,NA,Not significant,0.248
+59153105,0,NA,Not significant,0.73
+59153106,0,NA,Not significant,0.158
+59153107,0.993,Robust priority,Not significant,0.296
+59153108,0,NA,Not significant,0.247
+59153110,0,NA,Not significant,0.937
+59153111,0,NA,Not significant,0.508
+59153113,0,NA,High-high (hotspot),0.001
+59153114,0,NA,Not significant,0.987
+59153121,0,NA,Not significant,0.543
+59153122,0,NA,Not significant,0.887
+59153123,0.054,NA,Not significant,0.222
+59153124,0.273,NA,Not significant,0.486
+59153132,0.031,NA,Not significant,0.777
+59153133,0.042,NA,Not significant,0.78
+59153134,0.585,"Priority, sensitive to weights",Not significant,0.666
+59153135,0.488,"Priority, sensitive to weights",Not significant,0.199
+59153136,0.313,NA,Not significant,0.162
+59153137,0.298,NA,High-high (hotspot),0.033
+59153138,0.194,NA,Not significant,0.313
+59153139,0.446,NA,Not significant,0.164
+59153140,0.261,NA,Not significant,0.777
+59153144,0,NA,Not significant,0.998
+59153151,0,NA,Not significant,0.361
+59153152,0.498,"Priority, sensitive to weights",Not significant,0.545
+59153153,0,NA,Not significant,0.09
+59153154,0,NA,Not significant,0.419
+59153155,0,NA,Not significant,0.239
+59153156,0,NA,Not significant,0.722
+59153157,0,NA,Not significant,0.864
+59153158,0,NA,Not significant,0.772
+59153159,0.362,NA,Not significant,0.729
+59153160,0.139,NA,Not significant,0.917
+59153161,0,NA,Not significant,0.521
+59153162,0.033,NA,Not significant,0.102
+59153163,0.478,NA,Not significant,0.86
+59153164,0.039,NA,Not significant,0.658
+59153165,0,NA,Not significant,0.853
+59153166,0,NA,Not significant,0.929
+59153167,0,NA,Not significant,0.233
+59153168,0,NA,Not significant,0.786
+59153171,0,NA,Not significant,0.081
+59153172,0,NA,High-high (hotspot),0.039
+59153181,0.765,"Priority, sensitive to weights",High-high (hotspot),0.001
+59153182,0.765,"Priority, sensitive to weights",High-high (hotspot),0.001
+59153183,0.59,"Priority, sensitive to weights",High-high (hotspot),0.001
+59153184,1,Robust priority,High-high (hotspot),0.001
+59153185,0,NA,High-high (hotspot),0.008
+59153186,0,NA,Outlier,0.001
+59153187,0,NA,High-high (hotspot),0.001
+59153188,0,NA,High-high (hotspot),0.029
+59153189,0.005,NA,High-high (hotspot),0.001
+59153190,0.471,"Priority, sensitive to weights",High-high (hotspot),0.024
+59153191,0.046,NA,Not significant,0.853
+59153192,1,Robust priority,Not significant,0.166
+59153193,0,NA,Not significant,0.703
+59153194,0,NA,Not significant,0.265
+59153195,0,NA,Not significant,0.164
+59153196,0.481,"Priority, sensitive to weights",High-high (hotspot),0.032
+59153197,0.47,NA,Not significant,0.124
+59153198,0.209,NA,Not significant,0.123
+59153199,0,NA,Not significant,0.527
+59153200,0,NA,Not significant,0.449
+59153201,0,NA,Not significant,0.546
+59153202,0,NA,Not significant,0.08
+59153203,0,NA,Not significant,0.125
+59153204,0,NA,Not significant,0.342
+59153205,0,NA,Not significant,0.13
+59153206,0.493,"Priority, sensitive to weights",Not significant,0.168
+59153207,0,NA,Not significant,0.477
+59153208,0.496,"Priority, sensitive to weights",Not significant,0.223
+59153209,0,NA,Not significant,0.198
+59153210,0,NA,Not significant,0.335
+59153211,0,NA,Not significant,0.428
+59153212,0,NA,Not significant,0.723
+59153213,0,NA,Not significant,0.902
+59153214,0,NA,Not significant,0.708
+59153215,0.005,NA,Not significant,0.426
+59153216,0.047,NA,Not significant,0.789
+59153217,0,NA,Not significant,0.635
+59153218,0,NA,Not significant,0.351
+59153219,0,NA,Not significant,0.197
+59153220,0,NA,Not significant,0.952
+59153221,0,NA,Not significant,0.852
+59153222,0.028,NA,Not significant,0.817
+59153223,0,NA,Not significant,0.637
+59153224,0,NA,Not significant,0.484
+59153225,0.05,NA,Not significant,0.22
+59153226,0,NA,Not significant,0.67
+59153227,0.33,NA,Not significant,0.886
+59153228,0.217,NA,Not significant,0.341
+59153229,0.224,NA,Not significant,0.705
+59153230,0.027,NA,Not significant,0.787
+59153231,0,NA,Not significant,0.667
+59153232,0.002,NA,Not significant,0.78
+59153234,0.976,Robust priority,Not significant,0.752
+59153235,0.523,"Priority, sensitive to weights",Not significant,0.176
+59153236,0.372,NA,Not significant,0.618
+59153237,0,NA,Not significant,0.609
+59153238,0,NA,Not significant,0.16
+59153239,0,NA,Not significant,0.98
+59153240,0,NA,Not significant,0.055
+59153241,0,NA,Low-low,0.008
+59153246,0.221,NA,Not significant,0.164
+59153249,0,NA,Not significant,0.282
+59153250,0,NA,Not significant,0.181
+59153251,0,NA,Not significant,0.286
+59153252,0,NA,Not significant,0.404
+59153253,0,NA,Not significant,0.795
+59153254,0,NA,Not significant,0.611
+59153255,0,NA,Not significant,0.419
+59153256,0,NA,Not significant,0.979
+59153257,0,NA,Not significant,0.793
+59153258,0,NA,Not significant,0.556
+59153259,0.04,NA,Not significant,0.394
+59153261,0,NA,Not significant,0.23
+59153262,0,NA,Not significant,NA
+59153263,0.987,Robust priority,Not significant,0.188
+59153264,0.246,NA,Not significant,0.061
+59153265,0,NA,Not significant,0.127
+59153266,0,NA,Not significant,0.117
+59153267,0,NA,Not significant,0.417
+59153268,0,NA,Not significant,0.534
+59153269,0,NA,Not significant,0.869
+59153270,0,NA,Not significant,0.574
+59153271,0,NA,Not significant,0.319
+59153272,0.561,"Priority, sensitive to weights",Not significant,0.84
+59153273,0,NA,Not significant,0.19
+59153274,0.001,NA,High-high (hotspot),0.042
+59153275,0.58,"Priority, sensitive to weights",Not significant,0.054
+59153276,0.269,NA,Not significant,0.353
+59153277,0.614,"Priority, sensitive to weights",Not significant,0.195
+59153278,0.72,"Priority, sensitive to weights",Not significant,0.151
+59153279,0,NA,Not significant,0.231
+59153280,0.001,NA,Not significant,0.754
+59153281,0.001,NA,Not significant,0.433
+59153282,0,NA,Not significant,0.678
+59153283,0.34,NA,Not significant,0.056
+59153284,0.729,"Priority, sensitive to weights",Not significant,0.485
+59153285,0.126,NA,Not significant,0.176
+59153286,0.098,NA,Not significant,0.25
+59153287,0.242,NA,Not significant,0.542
+59153288,0.324,NA,Not significant,0.32
+59153289,0.345,NA,Not significant,0.2
+59153290,0.516,"Priority, sensitive to weights",Not significant,0.533
+59153291,0.258,NA,High-high (hotspot),0.002
+59153292,0,NA,Not significant,0.136
+59153293,0,NA,Not significant,0.202
+59153295,0,NA,Not significant,0.086
+59153296,0.502,"Priority, sensitive to weights",High-high (hotspot),0.046
+59153297,0.347,NA,Not significant,0.333
+59153298,0,NA,High-high (hotspot),0.02
+59153299,0.065,NA,Not significant,0.386
+59153300,0.57,"Priority, sensitive to weights",Not significant,0.308
+59153301,0,NA,Not significant,0.212
+59153302,0.431,"Priority, sensitive to weights",Not significant,0.2
+59153303,0.469,"Priority, sensitive to weights",Not significant,0.145
+59153304,0.055,NA,Not significant,0.313
+59153305,0.295,NA,Not significant,0.182
+59153306,0,NA,Not significant,0.471
+59153307,0,NA,Not significant,0.56
+59153308,0,NA,Not significant,0.632
+59153327,0.734,"Priority, sensitive to weights",Not significant,0.094
+59153328,0.45,"Priority, sensitive to weights",High-high (hotspot),0.011
+59153329,0,NA,Not significant,0.067
+59153330,0.939,Robust priority,Not significant,NA
+59153331,0,NA,High-high (hotspot),0.033
+59153332,0.894,Robust priority,High-high (hotspot),0.002
+59153333,0,NA,Not significant,0.881
+59153334,0,NA,Not significant,0.899
+59153342,0,NA,Not significant,0.666
+59153343,0.772,"Priority, sensitive to weights",High-high (hotspot),0.005
+59153344,0,NA,Not significant,0.357
+59153345,0,NA,High-high (hotspot),0.009
+59153351,0,NA,Not significant,0.326
+59153352,0,NA,Not significant,0.907
+59153358,0,NA,Not significant,0.553
+59153359,0,NA,Low-low,0.023
+59153370,0.357,NA,High-high (hotspot),0.007
+59153371,0.542,"Priority, sensitive to weights",High-high (hotspot),0.007
+59153372,0.608,"Priority, sensitive to weights",Not significant,0.083
+59153373,0.582,"Priority, sensitive to weights",Not significant,0.205
+59153394,0,NA,Not significant,0.094
+59153397,0,NA,Not significant,0.52
+59153398,0,NA,High-high (hotspot),0.004
+59153400,0.482,"Priority, sensitive to weights",High-high (hotspot),0.031
+59153402,0,NA,High-high (hotspot),0.043
+59153406,0,NA,Not significant,0.1
+59153407,0,NA,Not significant,0.255
+59153408,0.963,Robust priority,High-high (hotspot),0.001
+59153409,0.903,Robust priority,High-high (hotspot),0.005
+59153410,0.932,Robust priority,High-high (hotspot),0.001
+59153411,0.958,Robust priority,High-high (hotspot),0.032
+59153412,0,NA,High-high (hotspot),0.004
+59153450,0,NA,Not significant,0.489
+59153451,0,NA,Not significant,0.593
+59153452,0,NA,Not significant,0.364
+59153453,0,NA,Not significant,0.061
+59153461,0,NA,Not significant,0.65
+59153464,0.287,NA,Not significant,0.162
+59153466,0.532,"Priority, sensitive to weights",Not significant,0.086
+59153467,0.31,NA,Not significant,0.265
+59153469,0.82,Robust priority,Not significant,0.148
+59153470,0.088,NA,Not significant,0.074
+59153471,0.464,"Priority, sensitive to weights",High-high (hotspot),0.044
+59153472,0,NA,Not significant,0.563
+59153473,0.024,NA,Not significant,0.202
+59153474,0.132,NA,Not significant,0.284
+59153476,0.397,NA,High-high (hotspot),0.002
+59153477,0.598,"Priority, sensitive to weights",Not significant,NA
+59153479,0.701,"Priority, sensitive to weights",High-high (hotspot),0.008
+59153480,0.432,NA,High-high (hotspot),0.02
+59153481,0.499,"Priority, sensitive to weights",High-high (hotspot),0.019
+59153482,0.492,"Priority, sensitive to weights",Not significant,0.053
+59153483,0.509,"Priority, sensitive to weights",High-high (hotspot),0.009
+59153484,0,NA,Not significant,0.737
+59153485,0.106,NA,Not significant,0.609
+59153487,0,NA,Not significant,0.845
+59153490,0,NA,Not significant,0.978
+59153491,0,NA,Not significant,0.329
+59153492,0,NA,Not significant,0.29
+59153498,0.891,Robust priority,Not significant,0.165
+59153499,0.209,NA,Not significant,0.842
+59153500,0,NA,Not significant,0.308
+59153528,0.631,"Priority, sensitive to weights",High-high (hotspot),0.003
+59153529,0,NA,Not significant,0.163
+59153530,0.861,Robust priority,High-high (hotspot),0.001
+59153533,0,NA,Low-low,0.001
+59153534,0,NA,Low-low,0.001
+59153539,0,NA,Not significant,0.714
+59153540,0,NA,Not significant,0.457
+59153552,0.644,"Priority, sensitive to weights",High-high (hotspot),0.016
+59153553,0,NA,Not significant,0.134
+59153562,0,NA,Not significant,0.15
+59153567,0,NA,Not significant,0.089
+59153568,0,NA,Not significant,0.097
+59153570,0,NA,Not significant,0.26
+59153571,0,NA,Low-low,0.016
+59153572,0,NA,Not significant,0.14
+59153573,0,NA,Low-low,0.002
+59153574,0,NA,Not significant,0.307
+59153575,0,NA,Low-low,0.027
+59153576,0,NA,Low-low,0.001
+59153579,0.995,Robust priority,High-high (hotspot),0.002
+59153580,0.576,"Priority, sensitive to weights",Not significant,0.069
+59153581,0.875,Robust priority,High-high (hotspot),0.001
+59153582,0.507,"Priority, sensitive to weights",High-high (hotspot),0.001
+59153583,1,Robust priority,High-high (hotspot),0.019
+59153585,0.87,Robust priority,High-high (hotspot),0.001
+59153586,0,NA,Not significant,0.116
+59153587,0.503,"Priority, sensitive to weights",Not significant,NA
+59153588,0.729,"Priority, sensitive to weights",High-high (hotspot),0.015
+59153589,0.749,"Priority, sensitive to weights",High-high (hotspot),0.004
+59153590,0.175,NA,High-high (hotspot),0.001
+59153591,0,NA,Not significant,0.095
+59153602,0,NA,Not significant,NA
+59153616,0,NA,Not significant,0.509
+59153617,0,NA,Not significant,0.904
+59153618,0,NA,Not significant,0.627
+59153619,0,NA,Not significant,0.95
+59153620,0,NA,Not significant,0.22
+59153621,0.034,NA,Not significant,0.411
+59153622,0.004,NA,Not significant,0.549
+59153623,0,NA,Not significant,NA
+59153624,0,NA,Not significant,0.847
+59153625,0.005,NA,Not significant,0.391
+59153626,0,NA,Not significant,0.624
+59153627,0,NA,Not significant,0.926
+59153628,0,NA,Not significant,0.283
+59153629,0,NA,Not significant,0.239
+59153630,0.162,NA,Not significant,0.534
+59153631,0,NA,Not significant,0.539
+59153663,0,NA,Low-low,0.036
+59153664,0,NA,Not significant,0.229
+59153665,0,NA,Not significant,0.26
+59153666,0,NA,Not significant,NA
+59153667,0,NA,Not significant,NA
+59153668,0.698,"Priority, sensitive to weights",High-high (hotspot),0.003
+59153669,0.973,Robust priority,Not significant,0.058
+59153670,0.313,NA,High-high (hotspot),0.013
+59153671,0,NA,High-high (hotspot),0.006
+59153672,0,NA,High-high (hotspot),0.042
+59153673,0,NA,High-high (hotspot),0.033
+59153674,0,NA,Not significant,0.136
+59153675,0,NA,Not significant,0.096
+59153676,0,NA,High-high (hotspot),0.036
+59153677,0.406,NA,Not significant,0.125
+59153678,0.849,Robust priority,Not significant,0.069
+59153679,0,NA,High-high (hotspot),0.03
+59153680,0,NA,Not significant,0.143
+59153681,0.336,NA,High-high (hotspot),0.013
+59153682,0.506,"Priority, sensitive to weights",High-high (hotspot),0.01
+59153683,0.302,NA,Not significant,0.075
+59153684,0.404,NA,High-high (hotspot),0.016
+59153685,0,NA,Not significant,0.728
+59153686,0.248,NA,Not significant,0.961
+59153687,0,NA,Not significant,0.686
+59153688,0,NA,Not significant,NA
+59153689,0,NA,Not significant,0.49
+59153690,0,NA,Outlier,0.041
+59153691,0.986,Robust priority,Not significant,0.76
+59153692,0,NA,Not significant,0.786
+59153701,0,NA,Not significant,0.635
+59153702,0,NA,Not significant,0.27
+59153703,0.153,NA,Not significant,0.086
+59153704,0,NA,Not significant,0.362
+59153705,0.098,NA,Not significant,0.467
+59153706,0,NA,Not significant,0.348
+59153707,0,NA,Not significant,0.802
+59153708,0.005,NA,Not significant,0.87
+59153709,0.047,NA,Not significant,0.303
+59153794,0.674,"Priority, sensitive to weights",Not significant,0.665
+59153795,0.218,NA,Not significant,0.828
+59153796,0,NA,Not significant,0.543
+59153797,0,NA,Not significant,0.209
+59153798,0,NA,Not significant,0.898
+59153799,0.13,NA,Not significant,0.801
+59153800,0.121,NA,Not significant,0.488
+59153801,0.185,NA,Not significant,0.83
+59153805,0.149,NA,Not significant,0.236
+59153806,0.044,NA,Not significant,0.274
+59153807,0,NA,Not significant,0.729
+59153809,0.176,NA,Not significant,0.528
+59153810,0,NA,Not significant,0.207
+59153812,0,NA,Not significant,0.256
+59153814,0.059,NA,Not significant,0.824
+59153815,0,NA,Not significant,0.825
+59153816,0,NA,Not significant,0.687
+59153818,0,NA,Not significant,0.588
+59153821,0,NA,Not significant,0.622
+59153825,0.161,NA,Not significant,0.567
+59153826,0,NA,Not significant,0.102
+59153831,0,NA,Not significant,0.248
+59153833,0,NA,High-high (hotspot),0.022
+59153835,0.515,"Priority, sensitive to weights",High-high (hotspot),0.002
+59153836,0.321,NA,High-high (hotspot),0.004
+59153838,0.789,"Priority, sensitive to weights",High-high (hotspot),0.001
+59153839,0,NA,High-high (hotspot),0.006
+59153843,0.108,NA,Not significant,0.531
+59153847,0.68,"Priority, sensitive to weights",Not significant,0.337
+59153849,0.559,"Priority, sensitive to weights",Not significant,0.109
+59153851,0.197,NA,High-high (hotspot),0.048
+59153852,0.512,"Priority, sensitive to weights",High-high (hotspot),0.035
+59153878,0,NA,Not significant,0.559
+59153879,0,NA,Not significant,0.724
+59153881,0,NA,Not significant,0.493
+59153882,0,NA,Not significant,0.372
+59153883,0,NA,Not significant,0.592
+59153921,0,NA,Not significant,0.833
+59153922,0,NA,Not significant,0.872
+59153945,0.686,"Priority, sensitive to weights",High-high (hotspot),0.018
+59153946,0.002,NA,Not significant,0.347
+59153948,0,NA,High-high (hotspot),0.026
+59153949,0,NA,Not significant,0.247
+59153950,0,NA,Not significant,0.285
+59153955,0.386,NA,Not significant,0.279
+59153956,0,NA,High-high (hotspot),0.036
+59153963,0,NA,Not significant,0.744
+59153965,0.257,NA,Not significant,0.552
+59153970,0.204,NA,High-high (hotspot),0.034
+59153971,0,NA,Not significant,0.244
+59153986,0,NA,Not significant,0.087
+59153988,0,NA,Not significant,0.893
+59153989,0,NA,Not significant,0.291
+59153990,0,NA,Not significant,0.925
+59153991,0,NA,Not significant,0.238
+59153994,0,NA,Not significant,0.251
+59153995,0,NA,Not significant,0.138
+59153996,0.151,NA,Not significant,0.938
+59154000,0.362,NA,Not significant,0.238
+59154002,0,NA,Outlier,0.028
+59154012,0,NA,Not significant,0.613
+59154013,0,NA,Not significant,0.78
+59154014,0.696,"Priority, sensitive to weights",Outlier,0.014
+59154015,0,NA,Not significant,0.377
+59154027,0.018,NA,Not significant,0.423
+59154034,0,NA,Not significant,0.158
+59154035,0,NA,Not significant,0.117
+59154053,0,NA,Outlier,0.002
+59154054,0,NA,Not significant,0.932
+59154078,0.25,NA,Not significant,0.396
+59154079,0,NA,Not significant,0.57
+59154080,0,NA,Not significant,0.259
+59154081,0,NA,Not significant,NA
+59154082,0,NA,Not significant,0.318
+59154084,0,NA,Not significant,0.363
+59154085,0,NA,Not significant,0.298
+59154087,0.352,NA,Not significant,0.376
+59154088,0,NA,Not significant,0.967
+59154089,0,NA,Low-low,0.029
+59154090,0,NA,Not significant,0.116
+59154091,0,NA,Not significant,0.098
+59154092,0,NA,Not significant,0.568
+59154093,0,NA,Not significant,0.37
+59154095,0,NA,Not significant,0.565
+59154096,0,NA,Not significant,0.599
+59154097,0,NA,Not significant,0.257
+59154099,0,NA,Not significant,0.929
+59154101,0,NA,Not significant,0.922
+59154102,0.57,"Priority, sensitive to weights",Not significant,0.158
+59154103,0,NA,Not significant,0.187
+59154104,0,NA,Not significant,0.162
+59154118,0,NA,Low-low,0.005
+59154119,0,NA,Not significant,0.323
+59154120,0,NA,Not significant,0.082
+59154121,0.067,NA,High-high (hotspot),0.01
+59154122,0.702,"Priority, sensitive to weights",Not significant,0.066
+59154123,0,NA,Not significant,0.235
+59154124,0,NA,Not significant,0.168
+59154125,0.264,NA,Not significant,0.219
+59154126,0,NA,Not significant,0.848
+59154127,0,NA,Not significant,0.747
+59154128,0,NA,High-high (hotspot),0.002
+59154129,0,NA,High-high (hotspot),0.036
+59154130,0,NA,High-high (hotspot),0.047
+59154131,0,NA,Not significant,0.089
+59154132,0.069,NA,Not significant,0.295
+59154133,0,NA,Not significant,0.39
+59154134,0.64,"Priority, sensitive to weights",Not significant,0.298
+59154135,0,NA,Not significant,0.126
+59154136,0,NA,Not significant,0.265
+59154137,0,NA,Not significant,0.348
+59154138,0,NA,Not significant,0.352
+59154139,0.291,NA,Not significant,0.977
+59154140,0.876,Robust priority,Not significant,0.207
+59154141,0,NA,Not significant,0.179
+59154142,0,NA,Not significant,0.702
+59154143,0.356,NA,Not significant,0.149
+59154144,0.297,NA,Not significant,0.366
+59154145,0.143,NA,Not significant,0.27
+59154146,0.524,"Priority, sensitive to weights",Not significant,0.164
+59154147,0.619,"Priority, sensitive to weights",Not significant,0.23
+59154148,0.126,NA,Not significant,0.252
+59154149,0.06,NA,Not significant,0.136
+59154150,0,NA,Not significant,0.94
+59154152,0,NA,Not significant,0.541
+59154154,0,NA,Not significant,0.954
+59154156,0.004,NA,Not significant,0.887
+59154157,0.161,NA,Not significant,0.618
+59154158,0,NA,Not significant,0.833
+59154159,0.418,"Priority, sensitive to weights",Not significant,0.978
+59154164,0,NA,Not significant,0.374
+59154165,0.008,NA,Not significant,0.633
+59154166,0.029,NA,Not significant,0.978
+59154167,0,NA,Not significant,0.845
+59154168,0.001,NA,Not significant,0.548
+59154169,0.049,NA,Not significant,0.784
+59154172,0,NA,Not significant,0.842
+59154173,0.003,NA,Not significant,0.326
+59154174,0.006,NA,Not significant,0.153
+59154177,0.178,NA,Not significant,0.28
+59154180,0.288,NA,Not significant,0.298
+59154181,0.953,Robust priority,High-high (hotspot),0.038
+59154182,0.05,NA,Outlier,0.002
+59154183,0.21,NA,Not significant,0.443
+59154184,0.168,NA,Not significant,0.854
+59154185,0.07,NA,High-high (hotspot),0.007
+59154186,0.162,NA,Not significant,0.655
+59154187,0.372,NA,High-high (hotspot),0.002
+59154188,0,NA,Not significant,0.797
+59154189,0,NA,Not significant,0.406
+59154190,0,NA,Not significant,0.812
+59154191,0,NA,Not significant,0.13
+59154192,0,NA,Not significant,0.85
+59154193,0,NA,Not significant,0.66
+59154194,0,NA,Not significant,0.582
+59154195,0.348,NA,Not significant,0.54
+59154196,0.152,NA,Not significant,0.408
+59154406,0,NA,Low-low,0.012
+59154407,0,NA,Not significant,0.098
+59270048,0,NA,Not significant,0.613
+59270051,0,NA,Not significant,NA
+59270052,0,NA,Not significant,0.524
+59270053,0,NA,Not significant,0.424
+59270054,0,NA,Not significant,0.566
+59270055,0,NA,Not significant,0.744
+59270056,0,NA,Not significant,0.525
+59270057,0,NA,Not significant,0.915
+59270058,0,NA,Not significant,0.207
+59270059,0,NA,Not significant,0.777
+59270060,0,NA,Not significant,0.706
+59270061,0,NA,Not significant,0.454
+59270062,0,NA,Not significant,0.231
+59270063,0,NA,Not significant,0.089
+59270064,0,NA,Not significant,0.887
+59270065,0,NA,Not significant,0.731
+59270066,0,NA,Not significant,0.62
+59270067,0,NA,Not significant,0.923
+59270068,0,NA,Not significant,0.983
+59270069,0,NA,Low-low,0.042
+59270070,0,NA,Not significant,NA
+59270071,0,NA,Not significant,0.155
+59270072,0,NA,Not significant,NA
+59270073,0,NA,Not significant,0.061
+59270074,0,NA,Not significant,0.058
+59270075,0,NA,Low-low,0.036
+59270076,0,NA,Not significant,0.058
+59270077,0,NA,Not significant,0.555
+59270078,0,NA,Not significant,0.889
+59270079,0,NA,Not significant,0.704
+59270080,0,NA,Not significant,0.791
+59270082,0,NA,Not significant,0.914
+59270083,0,NA,Not significant,0.709
+59270084,0,NA,Not significant,0.977
+59270085,0,NA,Not significant,0.805
+59270086,0,NA,Not significant,NA
+59270087,0,NA,Not significant,NA
+59270089,0,NA,Not significant,0.658
+59270090,0,NA,Not significant,0.403
+59290097,0,NA,Not significant,0.705
+59290111,0,NA,Not significant,0.971
+59290112,0,NA,Not significant,0.947
+59290116,0,NA,Not significant,NA
+59290121,0,NA,Not significant,0.698
+59290129,0,NA,Not significant,NA
+59290131,0,NA,Not significant,0.646
+59290133,0,NA,Not significant,0.372
+59290135,0,NA,Not significant,0.309
+59290137,0,NA,Not significant,0.389
+59290139,0,NA,Not significant,0.265
+59290141,0,NA,Not significant,0.516
+59290143,0,NA,Not significant,0.198
+59290144,0,NA,Not significant,0.241
+59290145,0,NA,Not significant,0.225
+59290146,0,NA,Not significant,0.51
+59290147,0,NA,Not significant,0.813
+59290148,0,NA,Not significant,0.981
+59290149,0,NA,Not significant,0.533
+59290150,0,NA,Not significant,0.556
+59290151,0,NA,Not significant,0.665
+59290152,0,NA,Not significant,0.625
+59290153,0,NA,Not significant,0.677
+59290154,0,NA,Not significant,NA
+59290156,0,NA,Not significant,NA
+59290157,0,NA,Not significant,0.852
+59290158,0,NA,Not significant,0.594
+59290159,0,NA,Not significant,NA
+59290160,0,NA,Not significant,NA
+59290161,0,NA,Not significant,0.992
+59290162,0,NA,Not significant,0.34
+59290163,0,NA,Not significant,0.175
+59290164,0,NA,Not significant,0.185
+59290165,0,NA,Not significant,0.158
+59290166,0,NA,Not significant,0.654
+59290168,0,NA,Not significant,0.178
+59290170,0,NA,Not significant,0.468
+59290171,0,NA,Not significant,0.455
+59290172,0,NA,Not significant,0.892
+59290173,0,NA,Not significant,0.71
+59290176,0,NA,Not significant,0.705
+59290180,0,NA,Not significant,0.679
+59290181,0,NA,Not significant,NA
+59290183,0,NA,Not significant,0.483
+59290184,0,NA,Not significant,0.299
+59290186,0,NA,Not significant,0.769
+59290188,0,NA,Not significant,0.385
+59290189,0,NA,Not significant,0.447
+59290192,0,NA,Not significant,NA
+59290193,0,NA,Not significant,0.74
+59290194,0,NA,Not significant,0.951
+59290199,0,NA,Not significant,NA
+59310150,0,NA,Not significant,0.187
+59310153,0,NA,Not significant,NA
+59310154,0,NA,Not significant,0.094
+59310156,0,NA,Not significant,0.162
+59310162,0,NA,Not significant,0.059
+59310163,0,NA,Not significant,NA
+59310164,0,NA,Low-low,0.043
+59310165,0,NA,Low-low,0.011
+59310168,0,NA,Low-low,0.015
+59310169,0,NA,Low-low,0.026
+59310170,0,NA,Not significant,0.053
+59310171,0,NA,Low-low,0.002
+59310172,0,NA,Low-low,0.043
+59310173,0,NA,Not significant,0.112
+59310174,0,NA,Not significant,0.445
+59310175,0,NA,Low-low,0.04
+59310176,0,NA,Not significant,0.149
+59310177,0,NA,Low-low,0.025
+59310178,0,NA,Not significant,NA
+59310179,0,NA,Not significant,0.19
+59310180,0,NA,Low-low,0.022
+59310182,0,NA,Not significant,NA
+59310183,0,NA,Low-low,0.001
+59310184,0,NA,Not significant,NA
+59310186,0,NA,Not significant,NA
+59310187,0,NA,Low-low,0.002
+59310190,0,NA,Low-low,0.002
+59310191,0,NA,Low-low,0.002
+59310192,0,NA,Low-low,0.007
+59310193,0,NA,Not significant,NA
+59310195,0,NA,Low-low,0.049
+59310196,0,NA,Not significant,0.07
+59310197,0,NA,Low-low,0.021
+59310198,0,NA,Low-low,0.001
+59310200,0,NA,Not significant,NA
+59310201,0,NA,Not significant,0.428
+59310202,0,NA,Not significant,0.653
+59310203,0,NA,Not significant,0.059
+59310204,0,NA,Not significant,NA
+59310205,0,NA,Not significant,0.397
+59310206,0,NA,Low-low,0.015
+59310207,0,NA,Low-low,0.009
+59310208,0,NA,Not significant,0.422
+59310209,0,NA,Not significant,0.077
+59310210,0,NA,Not significant,0.065
+59310211,0,NA,Not significant,NA
+59310212,0,NA,Low-low,0.026
+59310213,0,NA,Low-low,0.004
+59310214,0,NA,Low-low,0.013
+59310215,0,NA,Low-low,0.014
+59310216,0,NA,Low-low,0.025
+59310217,0,NA,Not significant,0.09
+59310218,0,NA,Not significant,0.229
+59310221,0,NA,Low-low,0.001
+59310223,0,NA,Not significant,0.083
+59310225,0,NA,Low-low,0.001
+59310231,0,NA,Not significant,0.098
+59310232,0,NA,Low-low,0.004
+59310235,0,NA,Low-low,0.034
+59310236,0,NA,Low-low,0.024
+59310241,0,NA,Low-low,0.032
+59310253,0,NA,Low-low,0.001
+59310255,0,NA,Not significant,NA
+59410444,0,NA,Not significant,NA
+59410448,0,NA,Not significant,NA
+59410479,0,NA,Not significant,0.952
+59450025,0,NA,Not significant,0.816
+59450026,0,NA,Not significant,0.466
+59450027,0,NA,Not significant,0.841
+59450028,0,NA,Not significant,0.851
+59450029,0,NA,Not significant,0.915
+59450030,0,NA,Not significant,0.599
+59450031,0,NA,Not significant,0.815
+59450032,0,NA,Not significant,0.301
+59450033,0,NA,Not significant,0.314
+59490180,0,NA,Not significant,NA

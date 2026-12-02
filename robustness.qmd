@@ -1,0 +1,152 @@
+---
+pagetitle: "Methods and robustness | VCH climate equity profile"
+title: "How robust is the index?"
+---
+
+```{r}
+#| label: setup
+library(here)
+library(dplyr)
+library(readr)
+library(sf)
+library(leaflet)
+library(knitr)
+
+rb  <- readRDS(here("data", "processed", "robustness_summary.rds"))
+rda <- read_csv(here("data", "processed", "robustness_da.csv"),
+                col_types = cols(DAUID = col_character()))
+da  <- st_read(here("data", "processed", "vch_da_index.gpkg"), quiet = TRUE) |>
+  mutate(DAUID = as.character(DAUID)) |>
+  left_join(rda, by = "DAUID")
+
+f0  <- function(x) format(round(x), big.mark = ",")
+f1  <- function(x) sprintf("%.1f", x)
+f2  <- function(x) sprintf("%.2f", x)
+ci  <- function(row, fmt = f1) sprintf("%s (95%% CI %s to %s)", fmt(row$estimate), fmt(row$low), fmt(row$high))
+gap <- function(m) filter(rb$gap, measure == m)
+w   <- rb$weights
+```
+
+Any index involves judgment calls: which indicators to include, how to weight them, and what to do when data are missing. This page tests how much those choices affect the results, using the same checks you'd apply to any indicator before relying on it. The code is in `R/03_robustness.R`.
+
+## Sensitivity to the weights
+
+The index gives its five indicators equal weights. To see how much that choice matters, every neighbourhood was re-scored `r f0(rb$weights$n_runs)` times with random weights, and the priority areas were recalculated each time.
+
+- **The overall ranking is stable.** Dropping any one indicator still gives a ranking that correlates `r f2(min(rb$leave_one_out$rho))` to `r f2(max(rb$leave_one_out$rho))` with the original (table below).
+- **Individual priority flags are less stable.** Of the `r w$n_priority` priority neighbourhoods, `r round(w$pct_half_or_more)`% stay priority in at least half the weightings, and `r w$n_robust` stay priority in at least 80% of them. Across all weightings, `r f0(w$n_ever)` neighbourhoods are flagged at least once.
+
+So the broad pattern doesn't depend on the weights, but whether a particular neighbourhood is flagged sometimes does. The map below shows the priority areas in two tiers: a **robust core** (`r w$n_robust` neighbourhoods) and those **sensitive to the weights** (`r w$n_sensitive`).
+
+```{r}
+#| label: leave-one-out
+rb$leave_one_out |>
+  transmute(`Indicator left out` = indicator,
+            `Rank correlation with the full index` = f2(rho),
+            `Priority areas still flagged (%)` = round(pct_priority_kept)) |>
+  kable(align = "lrr")
+```
+
+```{r}
+#| label: tier-map
+tier_cols <- c("Robust priority" = "#7A1A0E", "Priority, sensitive to weights" = "#FF7A33")
+pal_tier  <- colorFactor(unname(tier_cols), levels = names(tier_cols), na.color = "transparent")
+hot <- filter(da, lisa_cluster == "High-high (hotspot)")
+
+da$popup <- paste0(
+  "<strong>", da$chsa_name, "</strong><br>Dissemination area ", da$DAUID,
+  "<br>Vulnerability quintile: ", ifelse(is.na(da$svi_quintile), "not scored", da$svi_quintile),
+  ifelse(is.na(da$share_priority), "",
+         sprintf("<br>Flagged as priority in %.0f%% of weightings", 100 * da$share_priority)),
+  ifelse(!is.na(da$lisa_cluster) & da$lisa_cluster == "High-high (hotspot)",
+         "<br><strong>Vulnerability hotspot</strong>", "")
+)
+
+leaflet(width = "100%", height = "600px") |>
+  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
+  addMapPane("outlines", zIndex = 450) |>
+  addPolygons(data = da, fillColor = ~pal_tier(tier), fillOpacity = 0.85,
+              color = "#C9C1B3", weight = 0.3, popup = ~popup,
+              group = "Priority tiers") |>
+  addPolygons(data = hot, fill = FALSE, color = "#2340FF", weight = 2, opacity = 1,
+              group = "Vulnerability hotspots",
+              options = pathOptions(interactive = FALSE, pane = "outlines")) |>
+  addLegend(colors = unname(tier_cols), labels = names(tier_cols),
+            position = "bottomright", title = "Priority areas", opacity = 0.85) |>
+  addLegend(colors = "#2340FF", labels = "Hotspot (outline)",
+            position = "bottomleft", opacity = 1) |>
+  addLayersControl(overlayGroups = c("Priority tiers", "Vulnerability hotspots"),
+                   options = layersControlOptions(collapsed = FALSE)) |>
+  setView(lng = -123.12, lat = 49.25, zoom = 11)
+```
+
+## Missing data isn't neutral
+
+Statistics Canada doesn't publish low-income figures for `r rb$missing$n_missing` neighbourhoods in the region (about `r f0(rb$missing$pop_missing)` people), including First Nations reserves, where the low-income measure isn't applied. The index scores these neighbourhoods on their other four indicators rather than dropping them.
+
+That choice affects where they land. Under the current approach, most fall in the least vulnerable fifths. If their low income were in fact high, more of them would move into the most vulnerable fifths:
+
+```{r}
+#| label: missing
+rb$missing$scenarios |>
+  transmute(`Assumption about low income` = assumption,
+            `In the two most vulnerable fifths` = top_two_fifths,
+            `In the two least vulnerable fifths` = bottom_two_fifths) |>
+  kable(align = "lrr")
+```
+
+The largest groups are in `r paste(head(rb$missing$chsas$chsa_name, 4), collapse = ", ")`. For these communities, the index is likely to understate vulnerability, and local knowledge should carry more weight than the score.
+
+## Agreement with Statistics Canada's index
+
+The validation on the main page uses a rank correlation. A stricter test is whether the two indices put each neighbourhood in the same group. Comparing quintiles within the VCH region (`r f0(rb$agreement$n)` neighbourhoods):
+
+- **Same fifth:** `r round(rb$agreement$pct_same)`% of neighbourhoods. **Same or neighbouring fifth:** `r round(rb$agreement$pct_within)`%.
+- **Weighted kappa:** `r f2(rb$agreement$kappa[1])` (95% CI `r f2(rb$agreement$kappa[2])` to `r f2(rb$agreement$kappa[3])`). Kappa measures agreement beyond what chance alone would produce, with partial credit for near misses.
+
+## Do vulnerable neighbourhoods cluster?
+
+Neighbourhoods next to each other tend to have similar scores (global Moran's I = `r f2(rb$clustering$moran_I)`, permutation p `r ifelse(rb$clustering$moran_p < 0.001, "< 0.001", paste("=", f2(rb$clustering$moran_p)))`). A local version of the same test identifies `r rb$clustering$n_hotspot` neighbourhoods in statistically significant clusters of high vulnerability (p < 0.05), or `r rb$clustering$n_hotspot_fdr` after allowing for testing every neighbourhood (false discovery rate 5%). They are outlined in blue on the map above.
+
+## People in priority areas
+
+Area-level results describe neighbourhoods, not individuals: not everyone in a priority area is vulnerable, and many vulnerable people live elsewhere. Counting the people in the at-risk groups helps keep that in view.
+
+```{r}
+#| label: people
+rb$people |>
+  mutate(group = factor(group, levels = c("Robust priority", "Priority, sensitive to weights", "Other"))) |>
+  arrange(group) |>
+  transmute(` ` = as.character(group), Neighbourhoods = f0(neighbourhoods),
+            Population = f0(population), `Aged 65 and over` = f0(aged_65_plus),
+            `Living alone` = f0(living_alone)) |>
+  kable(align = "lrrrr")
+```
+
+## The green cover gap
+
+These measures describe how vegetation cover differs between more and less vulnerable urban neighbourhoods (`r f0(rb$n_urban)` neighbourhoods with vegetation data). Confidence intervals come from a bootstrap that resamples whole CHSAs, because neighbouring areas aren't independent.
+
+- **Slope index of inequality:** `r ci(gap("sii"))` percentage points. Across the population, from the least to the most vulnerable end, modelled vegetation cover is about `r round(abs(gap("sii")$estimate))` points lower.
+- **Relative index of inequality:** `r ci(gap("rii"), f2)`. The most vulnerable end has about `r round(100 * gap("rii")$estimate)`% of the vegetation cover of the least vulnerable end.
+
+Much of the gap goes with population density: more vulnerable neighbourhoods are more often dense, with less room for trees. Density could be part of how the gap arises rather than an alternative explanation, so the estimates are shown both ways.
+
+```{r}
+#| label: gap
+tibble(
+  Model = c("Unadjusted", "Allowing for population density",
+            "Allowing for density, comparing within the same CHSA"),
+  `Difference in vegetation cover per 0.1 higher vulnerability score (percentage points)` =
+    c(ci(gap("crude")), ci(gap("adjusted")), ci(gap("within_chsa")))
+) |> kable(align = "lr")
+```
+
+The indicators don't all point the same way. Renter households (rank correlation with vegetation cover `r f2(rb$indicator_rho$rho[4])`) and one-person households (`r f2(rb$indicator_rho$rho[2])`) go with less green cover, while older adults (`r f2(rb$indicator_rho$rho[1])`) go with more, because older residents more often live in greener, less dense areas.
+
+## Limitations
+
+- **Area-level data.** All results describe neighbourhoods, not individuals (the ecological fallacy).
+- **No outcome validation.** The index is compared with another index, not with health outcomes, so it shows where vulnerable populations are concentrated, not who experiences harm.
+- **Vegetation data cover large urban areas only.** Rural communities can't be assessed for green cover.
+- **Census timing.** The indicators are from 2021 and will change.

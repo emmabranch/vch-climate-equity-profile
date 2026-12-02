@@ -16,6 +16,7 @@
 - Maps the index alongside vegetation cover on an interactive map, with population-weighted results for 45 Community Health Service Areas.
 - Flags priority areas: neighbourhoods in the most vulnerable fifth of the region that are also in the lowest third for vegetation cover.
 - Summarises the results in a two-page briefing note for Medical Health Officers and local government planners.
+- Tests how robust the index is (a [Methods and robustness](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html) page): sensitivity to the weights, the effect of missing low-income data, agreement with Statistics Canada's index (weighted kappa), spatial clustering (Moran's I and LISA), people in at-risk groups in priority areas, and the green cover gap (slope and relative index of inequality, with and without allowing for population density).
 
 ## Key findings
 
@@ -100,12 +101,14 @@ Strong agreement with the CISV, which is designed for natural hazards, supports 
 vch-climate-equity-profile/
 ├── R/
 │   ├── 01_download_data.R    # Download boundaries, census, CISV, CIMD, vegetation
-│   └── 02_build_index.R      # Clean data, build index, validate, summarise by CHSA
+│   ├── 02_build_index.R      # Clean data, build index, validate, summarise by CHSA
+│   └── 03_robustness.R       # Robustness checks for the Methods and robustness page
 ├── data/
 │   ├── raw/                  # Raw downloads (not committed; recreate with 01)
 │   └── processed/            # Analysis outputs used by the map and briefing
 ├── index.qmd                 # Home page: banner, key figures, interactive map, CHSA table
 ├── briefing.qmd              # Two-page briefing note (HTML and PDF)
+├── robustness.qmd            # Methods and robustness page
 ├── _quarto.yml               # Website settings
 ├── _brand.yml, brand.scss    # Shared portfolio theme (fonts, colours, navbar)
 ├── footer.html               # Shared portfolio footer
@@ -123,7 +126,7 @@ vch-climate-equity-profile/
 3. Download two large Statistics Canada files by hand into `data/raw/`:
    - **Census Profile 2021**, comprehensive download for "Canada, provinces, territories, census divisions (CDs), census subdivisions (CSDs) and dissemination areas (DAs) – British Columbia only" (CSV), saved as `census_profile_bc.zip`
    - **2021 dissemination area cartographic boundary file** (shapefile), saved as `lda_000b21a_e.zip`
-4. Run `R/01_download_data.R`, then `R/02_build_index.R`.
+4. Run `R/01_download_data.R`, then `R/02_build_index.R`, then `R/03_robustness.R`.
 5. Build the website and briefing: run `quarto render` in the Terminal (Quarto 1.4 or later).
 
 Built with R (sf, dplyr, tidyr, readr, bcdata, cansim, leaflet, htmltools, knitr), Quarto with a custom SCSS theme, Typst (for the PDF briefing), renv, and GitHub Pages.

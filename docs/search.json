@@ -75,5 +75,61 @@
     "title": "\nWho is most vulnerable to heat and smoke?\n \nAnd where is green cover lowest?\n",
     "section": "About this project",
     "text": "About this project\n\nThis is an independent portfolio project using open data. It is not affiliated with or endorsed by Vancouver Coastal Health. Methods, data sources, licences, and limitations are documented in the GitHub repository.\n\nData: Statistics Canada 2021 Census Profile and boundary files; Statistics Canada Canadian Index of Social Vulnerability and Canadian Index of Multiple Deprivation (2021); Statistics Canada vegetation cover in large urban areas (Table 38-10-0187-01); BC Ministry of Health Community Health Service Area boundaries (BC Data Catalogue). The recommendations in the briefing draw on Vancouver Coastal Health’s CLEAR report (2025). Basemap: Esri World Light Gray Canvas (Esri, HERE, Garmin, © OpenStreetMap contributors)."
+  },
+  {
+    "objectID": "robustness.html",
+    "href": "robustness.html",
+    "title": "How robust is the index?",
+    "section": "",
+    "text": "Any index involves judgment calls: which indicators to include, how to weight them, and what to do when data are missing. This page tests how much those choices affect the results, using the same checks you’d apply to any indicator before relying on it. The code is in R/03_robustness.R."
+  },
+  {
+    "objectID": "robustness.html#sensitivity-to-the-weights",
+    "href": "robustness.html#sensitivity-to-the-weights",
+    "title": "How robust is the index?",
+    "section": "Sensitivity to the weights",
+    "text": "Sensitivity to the weights\nThe index gives its five indicators equal weights. To see how much that choice matters, every neighbourhood was re-scored 1,000 times with random weights, and the priority areas were recalculated each time.\n\nThe overall ranking is stable. Dropping any one indicator still gives a ranking that correlates 0.89 to 0.92 with the original (table below).\nIndividual priority flags are less stable. Of the 166 priority neighbourhoods, 84% stay priority in at least half the weightings, and 58 stay priority in at least 80% of them. Across all weightings, 457 neighbourhoods are flagged at least once.\n\nSo the broad pattern doesn’t depend on the weights, but whether a particular neighbourhood is flagged sometimes does. The map below shows the priority areas in two tiers: a robust core (58 neighbourhoods) and those sensitive to the weights (108).\n\n\n\n\n\n\n\n\n\n\nIndicator left out\nRank correlation with the full index\nPriority areas still flagged (%)\n\n\n\n\nAged 65 and over\n0.92\n86\n\n\nOne-person households\n0.89\n69\n\n\nLow income\n0.92\n73\n\n\nRenter households\n0.90\n67\n\n\nNo English or French\n0.90\n80"
+  },
+  {
+    "objectID": "robustness.html#missing-data-isnt-neutral",
+    "href": "robustness.html#missing-data-isnt-neutral",
+    "title": "How robust is the index?",
+    "section": "Missing data isn’t neutral",
+    "text": "Missing data isn’t neutral\nStatistics Canada doesn’t publish low-income figures for 40 neighbourhoods in the region (about 6,812 people), including First Nations reserves, where the low-income measure isn’t applied. The index scores these neighbourhoods on their other four indicators rather than dropping them.\nThat choice affects where they land. Under the current approach, most fall in the least vulnerable fifths. If their low income were in fact high, more of them would move into the most vulnerable fifths:\n\n\n\n\n\n\n\n\n\n\nAssumption about low income\nIn the two most vulnerable fifths\nIn the two least vulnerable fifths\n\n\n\n\nScored on the other four indicators (current)\n7\n25\n\n\nLow income at the 50th percentile\n6\n24\n\n\nLow income at the 75th percentile\n15\n17\n\n\nLow income at the 90th percentile\n17\n15\n\n\n\n\n\nThe largest groups are in Pemberton, University of British Columbia, Bella Coola Valley, Squamish. For these communities, the index is likely to understate vulnerability, and local knowledge should carry more weight than the score."
+  },
+  {
+    "objectID": "robustness.html#agreement-with-statistics-canadas-index",
+    "href": "robustness.html#agreement-with-statistics-canadas-index",
+    "title": "How robust is the index?",
+    "section": "Agreement with Statistics Canada’s index",
+    "text": "Agreement with Statistics Canada’s index\nThe validation on the main page uses a rank correlation. A stricter test is whether the two indices put each neighbourhood in the same group. Comparing quintiles within the VCH region (1,767 neighbourhoods):\n\nSame fifth: 46% of neighbourhoods. Same or neighbouring fifth: 86%.\nWeighted kappa: 0.55 (95% CI 0.52 to 0.57). Kappa measures agreement beyond what chance alone would produce, with partial credit for near misses."
+  },
+  {
+    "objectID": "robustness.html#do-vulnerable-neighbourhoods-cluster",
+    "href": "robustness.html#do-vulnerable-neighbourhoods-cluster",
+    "title": "How robust is the index?",
+    "section": "Do vulnerable neighbourhoods cluster?",
+    "text": "Do vulnerable neighbourhoods cluster?\nNeighbourhoods next to each other tend to have similar scores (global Moran’s I = 0.58, permutation p = 0.00). A local version of the same test identifies 151 neighbourhoods in statistically significant clusters of high vulnerability (p &lt; 0.05), or 41 after allowing for testing every neighbourhood (false discovery rate 5%). They are outlined in blue on the map above."
+  },
+  {
+    "objectID": "robustness.html#people-in-priority-areas",
+    "href": "robustness.html#people-in-priority-areas",
+    "title": "How robust is the index?",
+    "section": "People in priority areas",
+    "text": "People in priority areas\nArea-level results describe neighbourhoods, not individuals: not everyone in a priority area is vulnerable, and many vulnerable people live elsewhere. Counting the people in the at-risk groups helps keep that in view.\n\n\n\n\n\n\n\n\n\n\n\n\n\nNeighbourhoods\nPopulation\nAged 65 and over\nLiving alone\n\n\n\n\nRobust priority\n58\n43,708\n11,805\n12,885\n\n\nPriority, sensitive to weights\n108\n94,259\n14,395\n23,900\n\n\nOther\n1,607\n1,055,223\n195,085\n142,105"
+  },
+  {
+    "objectID": "robustness.html#the-green-cover-gap",
+    "href": "robustness.html#the-green-cover-gap",
+    "title": "How robust is the index?",
+    "section": "The green cover gap",
+    "text": "The green cover gap\nThese measures describe how vegetation cover differs between more and less vulnerable urban neighbourhoods (1,599 neighbourhoods with vegetation data). Confidence intervals come from a bootstrap that resamples whole CHSAs, because neighbouring areas aren’t independent.\n\nSlope index of inequality: -11.1 (95% CI -14.7 to -7.0) percentage points. Across the population, from the least to the most vulnerable end, modelled vegetation cover is about 11 points lower.\nRelative index of inequality: 0.67 (95% CI 0.59 to 0.78). The most vulnerable end has about 67% of the vegetation cover of the least vulnerable end.\n\nMuch of the gap goes with population density: more vulnerable neighbourhoods are more often dense, with less room for trees. Density could be part of how the gap arises rather than an alternative explanation, so the estimates are shown both ways.\n\n\n\n\n\n\n\n\n\nModel\nDifference in vegetation cover per 0.1 higher vulnerability score (percentage points)\n\n\n\n\nUnadjusted\n-2.2 (95% CI -2.7 to -1.6)\n\n\nAllowing for population density\n-1.2 (95% CI -1.7 to -0.6)\n\n\nAllowing for density, comparing within the same CHSA\n-0.8 (95% CI -1.1 to -0.4)\n\n\n\n\n\nThe indicators don’t all point the same way. Renter households (rank correlation with vegetation cover -0.45) and one-person households (-0.36) go with less green cover, while older adults (0.23) go with more, because older residents more often live in greener, less dense areas."
+  },
+  {
+    "objectID": "robustness.html#limitations",
+    "href": "robustness.html#limitations",
+    "title": "How robust is the index?",
+    "section": "Limitations",
+    "text": "Limitations\n\nArea-level data. All results describe neighbourhoods, not individuals (the ecological fallacy).\nNo outcome validation. The index is compared with another index, not with health outcomes, so it shows where vulnerable populations are concentrated, not who experiences harm.\nVegetation data cover large urban areas only. Rural communities can’t be assessed for green cover.\nCensus timing. The indicators are from 2021 and will change."
   }
 ]

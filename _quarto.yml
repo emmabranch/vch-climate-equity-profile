@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
     - briefing.qmd
+    - robustness.qmd
   resources:
     - .nojekyll
     - images/motif.svg
@@ -19,6 +20,8 @@ website:
         text: Map
       - href: briefing.qmd
         text: Briefing
+      - href: robustness.qmd
+        text: Methods and robustness
     right:
       - icon: github
         href: https://github.com/emmabranch/vch-climate-equity-profile

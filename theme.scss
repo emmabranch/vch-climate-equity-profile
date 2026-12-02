@@ -68,8 +68,12 @@
 /* ---------- Map and tables as panels (outlines come from the brand kit) ---------- */
 main .leaflet-container { box-shadow: 6px 6px 0 #111111; }
 .leaflet-control-layers, .leaflet-control .legend, .info.legend { font-family: "Bricolage Grotesque", sans-serif; }
-.table { background: #ffffff; border: 2px solid #111111; font-size: 0.95rem; }
-.table thead th { background: #F3EEE3; }
+.table { background: #F3EEE3; --bs-table-bg: #F3EEE3; border: 2px solid #111111; font-size: 0.95rem; }
+.table thead th { background: #AEB7FD; border-bottom: 2px solid #111111; }   /* the project pop colour */
+/* No grey zebra stripes: paper rows with thin ink rules */
+.table > :not(caption) > * > * { --bs-table-bg-type: transparent; --bs-table-accent-bg: transparent; box-shadow: none; }
+.table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-bg-type: transparent; --bs-table-accent-bg: transparent; }
+.table tbody td { border-bottom: 1px solid #111111; }
 
 /* ---------- Notes ---------- */
 .disclaimer {
