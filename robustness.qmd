@@ -106,7 +106,7 @@ The validation on the main page uses a rank correlation. A stricter test is whet
 
 ## Do vulnerable neighbourhoods cluster?
 
-Neighbourhoods next to each other tend to have similar scores (global Moran's I = `r f2(rb$clustering$moran_I)`, permutation p `r ifelse(rb$clustering$moran_p < 0.001, "< 0.001", paste("=", f2(rb$clustering$moran_p)))`). A local version of the same test identifies `r rb$clustering$n_hotspot` neighbourhoods in statistically significant clusters of high vulnerability (p < 0.05), or `r rb$clustering$n_hotspot_fdr` after allowing for testing every neighbourhood (false discovery rate 5%). They are outlined in blue on the map above.
+Neighbourhoods next to each other tend to have similar scores (global Moran's I = `r f2(rb$clustering$moran_I)`, permutation p `r ifelse(rb$clustering$moran_p <= 0.001, "≤ 0.001, the smallest possible with 999 permutations", paste("=", sprintf("%.3f", rb$clustering$moran_p)))`). A local version of the same test identifies `r rb$clustering$n_hotspot` neighbourhoods in statistically significant clusters of high vulnerability (p < 0.05), or `r rb$clustering$n_hotspot_fdr` after allowing for testing every neighbourhood (false discovery rate 5%). They are outlined in blue on the map above.
 
 ## People in priority areas
 
