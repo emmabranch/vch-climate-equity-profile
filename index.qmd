@@ -42,7 +42,8 @@ stripe_df <- da_tbl |>
   group_by(bin) |>
   summarise(fvc = mean(fvc_pct), .groups = "drop")
 
-pal_stripe <- colorNumeric(c("#d9c7a1", "#a8d5a2", "#1a7f4b"), domain = range(stripe_df$fvc))
+# Lavender = least vegetation cover, cerulean = most (the hero colours)
+pal_stripe <- colorNumeric(c("#AEB7FD", "#5C8CF0", "#0088C7"), domain = range(stripe_df$fvc))
 w <- 1000 / n_bins
 stripe_rects <- sprintf(
   '<rect x="%.2f" y="0" width="%.2f" height="26" fill="%s"><title>Vulnerability percentile %.0f to %.0f: %.0f%% vegetation cover</title></rect>',
@@ -74,7 +75,7 @@ div(class = "hero-full",
       a(class = "btn btn-accent", href = "#interactive-map", "Explore the map"),
       a(class = "btn btn-ghost", href = "briefing.html", "Read the briefing"),
       a(class = "btn btn-ghost", href = "https://github.com/emmabranch/vch-climate-equity-profile", "View the code")),
-    p(class = "hero-note", "Background: each stripe is a group of urban neighbourhoods, ordered from least vulnerable (left) to most vulnerable (right) and coloured by average vegetation cover: tan is less, green is more."),
+    p(class = "hero-note", "Background: each stripe is a group of urban neighbourhoods, ordered from least vulnerable (left) to most vulnerable (right) and coloured by average vegetation cover: lavender is less, blue is more."),
     p(class = "hero-note", "Not affiliated with or endorsed by Vancouver Coastal Health.")))
 ```
 

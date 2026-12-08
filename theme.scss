@@ -12,18 +12,20 @@
   --eb-accent-light: #00BAF8;
   --eb-pop: #AEB7FD;
   --eb-hero-glow: rgba(0, 0, 0, 0);
-  /* Colour block style: hero in a deeper teal (#004A63), paper text, lavender accent words and button */
-  --eb-hero-shade: 0, 74, 99;
-  --eb-hero-ink: #F3EEE3;
-  --eb-hero-accent: var(--eb-pop);
+  /* Colour block style: hero in bright cerulean (#0088C7) with ink title and text
+     (4.8:1) and paper accent words (3.4:1, large text). Lavender is only 2.1:1 on
+     cerulean, so it stays on the stripes, badge shadow, and button, not on text. */
+  --eb-hero-shade: 0, 136, 199;
+  --eb-hero-ink: #111111;
+  --eb-hero-accent: #F3EEE3;
   --eb-hero-btn: var(--eb-pop);
   --eb-hero-btn-ink: #111111;
   --eb-stripe: #111111;
 }
 
 /* ---------- Hero: let the vegetation stripes show ----------
-   Solid deep teal behind the text, then a short fade so the stripes on the
-   right show in their true tan and green (a see-through teal turns them grey). */
+   Solid cerulean behind the text, then a short fade so the stripes on the
+   right show in their true lavender and blue (stripe colours set in index.qmd). */
 .hero-full .hero-bg rect {
   stroke: #111111;
   stroke-width: 3px;
@@ -32,7 +34,7 @@
 .hero-full::before {
   background:
     radial-gradient(circle at 82% 20%, var(--eb-hero-glow) 0%, rgba(0, 0, 0, 0) 42%),
-    linear-gradient(100deg, rgba(0, 74, 99, 1) 0%, rgba(0, 74, 99, 1) 60%, rgba(0, 74, 99, 0.6) 72%, rgba(0, 74, 99, 0) 84%);
+    linear-gradient(100deg, rgba(0, 136, 199, 1) 0%, rgba(0, 136, 199, 1) 60%, rgba(0, 136, 199, 0.6) 72%, rgba(0, 136, 199, 0) 84%);
 }
 
 /* A long headline, so slightly smaller type and less space under the notes,
@@ -44,7 +46,7 @@
 /* On phones the text runs the full width, so keep the overlay darker throughout */
 @media (max-width: 700px) {
   .hero-full::before {
-    background: linear-gradient(100deg, rgba(0, 74, 99, 0.97) 0%, rgba(0, 74, 99, 0.94) 60%, rgba(0, 74, 99, 0.88) 100%);
+    background: linear-gradient(100deg, rgba(0, 136, 199, 0.97) 0%, rgba(0, 136, 199, 0.94) 60%, rgba(0, 136, 199, 0.88) 100%);
   }
 }
 
