@@ -10,7 +10,7 @@ project:
     - images/motif.svg
 
 website:
-  title: "VCH Climate Resilience and Equity Profile"
+  title: "VCH climate equity profile"
   favicon: images/favicon.png
   navbar:
     logo: images/motif.svg

@@ -1,5 +1,5 @@
 ---
-pagetitle: "Climate resilience and equity profile of VCH communities"
+pagetitle: "VCH climate equity profile"
 ---
 
 ```{r}
