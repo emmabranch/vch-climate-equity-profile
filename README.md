@@ -15,7 +15,7 @@
 - Builds a transparent social vulnerability index for 1,773 dissemination areas in the VCH region from five 2021 Census indicators, and validates it against Statistics Canada's Canadian Index of Social Vulnerability.
 - Maps the index alongside vegetation cover on an interactive map, with population-weighted results for 45 Community Health Service Areas.
 - Flags priority areas: neighbourhoods in the most vulnerable fifth of the region that are also in the lowest third for vegetation cover.
-- Summarises the results in a two-page briefing note for Medical Health Officers and local government planners.
+- Summarizes the results in a two-page briefing note for Medical Health Officers and local government planners.
 - Tests how robust the index is (a [Methods and robustness](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html) page): sensitivity to the weights, the effect of missing low-income data, agreement with Statistics Canada's index (weighted kappa), spatial clustering (Moran's I and LISA), people in at-risk groups in priority areas, and the green cover gap (slope and relative index of inequality, with and without allowing for population density).
 
 ## Key findings

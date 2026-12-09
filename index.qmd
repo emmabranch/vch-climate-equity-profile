@@ -74,7 +74,7 @@ div(class = "hero-full",
     div(class = "hero-buttons",
       a(class = "btn btn-accent", href = "#interactive-map", "Explore the map"),
       a(class = "btn btn-ghost", href = "briefing.html", "Read the briefing"),
-      a(class = "btn btn-ghost", href = "https://github.com/emmabranch/vch-climate-equity-profile", "View the code")),
+      a(class = "btn btn-ghost", href = "https://github.com/emmabranch/vch-climate-equity-profile", "Code on GitHub")),
     p(class = "hero-note", "Background: each stripe is a group of urban neighbourhoods, ordered from least vulnerable (left) to most vulnerable (right) and coloured by average vegetation cover: lavender is less, blue is more."),
     p(class = "hero-note", "Not affiliated with or endorsed by Vancouver Coastal Health.")))
 ```
@@ -86,7 +86,7 @@ stat <- function(num, lab) div(class = "stat-box", div(class = "num", num), div(
 
 div(class = "stat-row lift",
   stat(f0(n_da), "neighbourhoods scored (census dissemination areas)"),
-  stat(n_priority, sprintf("priority neighbourhoods, home to about %s people", f0(pop_priority))),
+  stat(n_priority, sprintf("priority neighbourhoods, home to about %s people", f0(round(pop_priority, -3)))),
   stat(tagList(sprintf("%.0f%%", veg_q5), span(class = "vs", " vs "), sprintf("%.0f%%", veg_q1)),
        "vegetation cover in the large urban area, most vs least vulnerable fifth"),
   stat(sprintf("%.2f", rho_cisv), "agreement with Statistics Canada's vulnerability index")
