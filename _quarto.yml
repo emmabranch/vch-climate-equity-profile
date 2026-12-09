@@ -21,7 +21,7 @@ website:
       - href: briefing.qmd
         text: Briefing
       - href: robustness.qmd
-        text: Methods and robustness
+        text: Methods
     right:
       - icon: github
         href: https://github.com/emmabranch/vch-climate-equity-profile
