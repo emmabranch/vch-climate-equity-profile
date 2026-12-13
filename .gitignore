@@ -17,3 +17,6 @@ data/raw/
 .DS_Store
 
 **/*.quarto_ipynb
+
+# Local copy of the monthly build check output
+_check/

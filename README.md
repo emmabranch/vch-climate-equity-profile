@@ -1,5 +1,7 @@
 # Climate resilience and equity profile of VCH communities
 
+[![Monthly build check](https://github.com/emmabranch/vch-climate-equity-profile/actions/workflows/monthly-check.yml/badge.svg)](https://github.com/emmabranch/vch-climate-equity-profile/actions/workflows/monthly-check.yml)
+
 **Which communities in the Vancouver Coastal Health (VCH) region are most socially vulnerable to extreme heat and wildfire smoke, and do they also have less green cover?**
 
 - **Project site and interactive map:** https://emmabranch.github.io/vch-climate-equity-profile/

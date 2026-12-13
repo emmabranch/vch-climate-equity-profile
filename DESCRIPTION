@@ -1,0 +1,18 @@
+Type: Project
+Package: vchclimateequityprofile
+Title: VCH climate equity profile
+Version: 1.0.0
+Description: Packages needed to render the site. Used by the monthly build
+    check in .github/workflows/monthly-check.yml. The data pipeline scripts
+    in R/ may need more, and are run by hand.
+License: file LICENSE
+Imports:
+    dplyr,
+    here,
+    htmltools,
+    knitr,
+    leaflet,
+    readr,
+    rmarkdown,
+    sf,
+    tidyr
